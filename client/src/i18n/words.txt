@@ -1,0 +1,897 @@
+Home|होम|होम
+Find Rooms|रूम शोधा|रूम खोजें
+Find Roommates|रूममेट शोधा|रूममेट खोजें
+Post Vacancy|रूम पोस्ट करा|रूम पोस्ट करें
+About Us|आमच्याबद्दल|हमारे बारे में
+About|माहिती|जानकारी
+Contact|संपर्क|संपर्क
+My rooms|माझ्या रूम्स|मेरे रूम
+Requests|विनंत्या|अनुरोध
+Saved rooms|सेव्ह केलेल्या रूम्स|सेव किए रूम
+Money|खर्च|खर्च
+Moving in|रूममध्ये राहायला जाणे|रूम में शिफ्ट होना
+Community|कम्युनिटी|कम्युनिटी
+My profile|माझी प्रोफाइल|मेरी प्रोफाइल
+Verification|पडताळणी|सत्यापन
+My reviews|माझे रिव्ह्यू|मेरे रिव्यू
+Account settings|अकाउंट सेटिंग्ज|अकाउंट सेटिंग्स
+Admin panel|अॅडमिन पॅनल|एडमिन पैनल
+Find|शोधा|खोजें
+Post|पोस्ट|पोस्ट
+Chat|चॅट|चैट
+Profile|प्रोफाइल|प्रोफाइल
+Log in|लॉग इन|लॉग इन
+Login|लॉग इन|लॉग इन
+Register|नोंदणी करा|रजिस्टर करें
+Log out|लॉग आउट|लॉग आउट
+Skip to content|मुख्य मजकुराकडे जा|मुख्य सामग्री पर जाएं
+Open menu|मेनू उघडा|मेनू खोलें
+Close menu|मेनू बंद करा|मेनू बंद करें
+Account menu|अकाउंट मेनू|अकाउंट मेनू
+Language|भाषा|भाषा
+Dark mode|डार्क मोड|डार्क मोड
+Light mode|लाइट मोड|लाइट मोड
+Verify your email to post a room.|रूम पोस्ट करण्यासाठी ईमेलची पडताळणी करा.|रूम पोस्ट करने के लिए ईमेल सत्यापित करें।
+Enter the code|कोड टाका|कोड डालें
+Find • Rent • Stay|शोधा • भाड्याने घ्या • राहा|खोजें • किराए पर लें • रहें
+Safety|सुरक्षितता|सुरक्षा
+Terms and privacy|अटी आणि गोपनीयता|शर्तें और गोपनीयता
+Loading|लोड होत आहे|लोड हो रहा है
+Cancel|रद्द करा|रद्द करें
+Close|बंद करा|बंद करें
+Save|सेव्ह करा|सेव करें
+Saved|सेव्ह झाले|सेव हो गया
+Edit|बदला|बदलें
+Delete|हटवा|हटाएं
+Deleted|हटवले|हटा दिया
+Remove|काढा|हटाएं
+Add|जोडा|जोड़ें
+Back|मागे|वापस
+Send|पाठवा|भेजें
+Yes|हो|हां
+No|नाही|नहीं
+Download|डाउनलोड|डाउनलोड
+Done|पूर्ण|पूरा
+Clear|पुसा|साफ़ करें
+Open|सुरू|चालू
+Try again|पुन्हा प्रयत्न करा|फिर कोशिश करें
+This did not load|हे लोड झाले नाही|यह लोड नहीं हुआ
+Something went wrong. Try again.|काहीतरी चुकले. पुन्हा प्रयत्न करा.|कुछ गड़बड़ हुई। फिर कोशिश करें।
+Something went wrong on our side. Try again.|आमच्याकडे काहीतरी चुकले. पुन्हा प्रयत्न करा.|हमारी ओर से कुछ गड़बड़ हुई। फिर कोशिश करें।
+No connection. Check your internet and try again.|इंटरनेट नाही. कनेक्शन तपासून पुन्हा प्रयत्न करा.|इंटरनेट नहीं है। कनेक्शन जांचकर फिर कोशिश करें।
+{0} is required.|{0} आवश्यक आहे.|{0} ज़रूरी है।
+Page not found|पान सापडले नाही|पेज नहीं मिला
+Go to home|होमवर जा|होम पर जाएं
+The link may be old or mistyped.|लिंक जुनी किंवा चुकीची असू शकते.|लिंक पुरानी या गलत हो सकती है।
+Find Your|तुमची|अपना
+Perfect Room|परफेक्ट रूम शोधा|परफेक्ट रूम खोजें
+Rooms, PGs and flats with a free bed, posted by students like you.|तुमच्यासारख्या विद्यार्थ्यांनी पोस्ट केलेल्या, बेड रिकामा असलेल्या रूम, पीजी आणि फ्लॅट.|आपके जैसे छात्रों द्वारा पोस्ट किए गए, खाली बेड वाले रूम, पीजी और फ्लैट।
+Search by city, area or college|शहर, भाग किंवा कॉलेजने शोधा|शहर, इलाके या कॉलेज से खोजें
+City, area or college|शहर, भाग किंवा कॉलेज|शहर, इलाका या कॉलेज
+Search rooms|रूम शोधा|रूम खोजें
+Post Your Vacancy|तुमची रूम पोस्ट करा|अपना रूम पोस्ट करें
+Popular categories|रूमचे प्रकार|रूम के प्रकार
+Latest vacancies|नवीन रूम्स|नए रूम
+View all|सर्व पहा|सभी देखें
+No rooms posted yet|अजून एकही रूम पोस्ट झालेली नाही|अभी कोई रूम पोस्ट नहीं हुआ
+Post a room|रूम पोस्ट करा|रूम पोस्ट करें
+Have a free bed? Be the first to post it.|बेड रिकामा आहे? पहिली पोस्ट तुम्ही करा.|बेड खाली है? पहली पोस्ट आप करें।
+Cities with open rooms|रूम उपलब्ध असलेली शहरे|जिन शहरों में रूम उपलब्ध हैं
+room|रूम|रूम
+rooms|रूम्स|रूम
+How it works|हे कसे चालते|यह कैसे काम करता है
+Create your student account and verify your email.|विद्यार्थी अकाउंट बनवा आणि ईमेलची पडताळणी करा.|छात्र अकाउंट बनाएं और ईमेल सत्यापित करें।
+Search or post|शोधा किंवा पोस्ट करा|खोजें या पोस्ट करें
+Find a room near your college, or list the free bed in yours.|कॉलेजजवळ रूम शोधा, किंवा तुमच्या रूममधला रिकामा बेड पोस्ट करा.|कॉलेज के पास रूम खोजें, या अपने रूम का खाली बेड पोस्ट करें।
+Visit and decide|पहा आणि ठरवा|देखें और तय करें
+Call, see the room, meet the roommates, then move in.|कॉल करा, रूम पहा, रूममेट्सना भेटा, मग राहायला जा.|कॉल करें, रूम देखें, रूममेट से मिलें, फिर शिफ्ट हों।
+Why RoomVacancy24|RoomVacancy24 का?|RoomVacancy24 क्यों?
+From students|विद्यार्थ्यांकडून|छात्रों की ओर से
+Rooms are posted by the students who live in them.|रूममध्ये राहणारे विद्यार्थीच रूम पोस्ट करतात.|रूम में रहने वाले छात्र ही रूम पोस्ट करते हैं।
+Direct contact|थेट संपर्क|सीधा संपर्क
+Talk to the roommate. No agent in between.|थेट रूममेटशी बोला. मध्ये एजंट नाही.|सीधे रूममेट से बात करें। बीच में कोई एजेंट नहीं।
+You control privacy|गोपनीयता तुमच्या हातात|गोपनीयता आपके हाथ में
+Your number and exact address stay hidden until you share them.|तुम्ही दाखवेपर्यंत तुमचा नंबर आणि अचूक पत्ता लपलेला राहतो.|जब तक आप न दिखाएं, आपका नंबर और सही पता छिपा रहता है।
+Stay safe|सुरक्षित राहा|सुरक्षित रहें
+Never send a deposit before you have visited the room and met the people living there.|रूम पाहिल्याशिवाय आणि तिथे राहणाऱ्यांना भेटल्याशिवाय कधीही डिपॉझिट पाठवू नका.|रूम देखे और वहां रहने वालों से मिले बिना कभी डिपॉज़िट न भेजें।
+Read the safety tips|सुरक्षितता टिप्स वाचा|सुरक्षा टिप्स पढ़ें
+Safety tips|सुरक्षितता टिप्स|सुरक्षा टिप्स
+Common questions|नेहमीचे प्रश्न|आम सवाल
+Ready to find your room?|रूम शोधायला तयार आहात?|रूम खोजने के लिए तैयार हैं?
+Registration is free for students.|विद्यार्थ्यांसाठी नोंदणी मोफत आहे.|छात्रों के लिए रजिस्ट्रेशन मुफ़्त है।
+Single Room|सिंगल रूम|सिंगल रूम
+Shared Room|शेअर्ड रूम|शेयर्ड रूम
+Hostel|हॉस्टेल|हॉस्टल
+Flat Sharing|फ्लॅट शेअरिंग|फ्लैट शेयरिंग
+Bed|बेड|बेड
+Wardrobe|कपाट|अलमारी
+Attached bathroom|अटॅच्ड बाथरूम|अटैच्ड बाथरूम
+Kitchen|स्वयंपाकघर|रसोई
+Washing machine|वॉशिंग मशीन|वॉशिंग मशीन
+Refrigerator|फ्रिज|फ्रिज
+Parking|पार्किंग|पार्किंग
+Lift|लिफ्ट|लिफ्ट
+24-hour water|२४ तास पाणी|24 घंटे पानी
+Security|सुरक्षा रक्षक|सिक्योरिटी
+Balcony|बाल्कनी|बालकनी
+Food included|जेवण समाविष्ट|खाना शामिल
+Electricity included|वीज समाविष्ट|बिजली शामिल
+Pet friendly|पाळीव प्राणी चालतात|पालतू जानवर की अनुमति
+{0} bed free|{0} बेड रिकामा|{0} बेड खाली
+{0} beds free|{0} बेड रिकामे|{0} बेड खाली
+anyone|कोणीही|कोई भी
+boys only|फक्त मुले|सिर्फ़ लड़के
+girls only|फक्त मुली|सिर्फ़ लड़कियां
+Anyone|कोणीही|कोई भी
+Boys only|फक्त मुले|सिर्फ़ लड़के
+Girls only|फक्त मुली|सिर्फ़ लड़कियां
+Boy|मुलगा|लड़का
+Girl|मुलगी|लड़की
+Boys|मुले|लड़के
+Girls|मुली|लड़कियां
+Other|इतर|अन्य
+Unfurnished|फर्निचर नाही|बिना फर्नीचर
+Semi-furnished|अर्धे फर्निचर|आधा फर्नीचर
+Furnished|फर्निचरसह|फर्नीचर सहित
+Any food|कोणतेही जेवण|कोई भी खाना
+Vegetarian|शाकाहारी|शाकाहारी
+Non-vegetarian|मांसाहारी|मांसाहारी
+No preference|काही अट नाही|कोई शर्त नहीं
+Not allowed|परवानगी नाही|अनुमति नहीं
+Allowed|परवानगी आहे|अनुमति है
+Early sleeper|लवकर झोपणारे|जल्दी सोने वाले
+Late sleeper|उशिरा झोपणारे|देर से सोने वाले
+Students|विद्यार्थी|छात्र
+Working people|नोकरी करणारे|नौकरी करने वाले
+Students or working|विद्यार्थी किंवा नोकरी करणारे|छात्र या नौकरी करने वाले
+1st year|पहिले वर्ष|पहला साल
+2nd year|दुसरे वर्ष|दूसरा साल
+3rd year|तिसरे वर्ष|तीसरा साल
+4th year|चौथे वर्ष|चौथा साल
+5th year|पाचवे वर्ष|पांचवां साल
+Postgraduate|पदव्युत्तर|स्नातकोत्तर
+PhD|पीएचडी|पीएचडी
+Coaching|कोचिंग|कोचिंग
+Draft|ड्राफ्ट|ड्राफ्ट
+Waiting for approval|मंजुरीची वाट|मंज़ूरी का इंतज़ार
+Paused|थांबवली|रोका गया
+Filled|भरली|भर गया
+Expired|मुदत संपली|समय समाप्त
+Rejected|नाकारली|अस्वीकृत
+No photo|फोटो नाही|फोटो नहीं
+Save room|रूम सेव्ह करा|रूम सेव करें
+Remove from saved rooms|सेव्हमधून काढा|सेव से हटाएं
+Room saved|रूम सेव्ह झाली|रूम सेव हो गया
+Removed from saved rooms|सेव्हमधून काढली|सेव से हटा दिया
+Verified|पडताळलेली|सत्यापित
+Location not added|पत्ता दिलेला नाही|पता नहीं दिया
+Rent not added|भाडे दिलेले नाही|किराया नहीं दिया
+per person / month|प्रति व्यक्ती / महिना|प्रति व्यक्ति / महीना
+, about {0} km away|, सुमारे {0} किमी दूर|, लगभग {0} किमी दूर
+See room details, locations and contact numbers.|रूमची माहिती, पत्ता आणि संपर्क नंबर पहा.|रूम की जानकारी, पता और संपर्क नंबर देखें।
+New here?|नवीन आहात?|नए हैं?
+Email or mobile number|ईमेल किंवा मोबाइल नंबर|ईमेल या मोबाइल नंबर
+Password|पासवर्ड|पासवर्ड
+Show password|पासवर्ड दाखवा|पासवर्ड दिखाएं
+Hide password|पासवर्ड लपवा|पासवर्ड छिपाएं
+Forgot password?|पासवर्ड विसरलात?|पासवर्ड भूल गए?
+Forgot password|पासवर्ड विसरलात|पासवर्ड भूल गए
+Email, mobile number or password is incorrect.|ईमेल, मोबाइल नंबर किंवा पासवर्ड चुकीचा आहे.|ईमेल, मोबाइल नंबर या पासवर्ड गलत है।
+Too many attempts. Try again in 15 minutes.|खूप प्रयत्न झाले. १५ मिनिटांनी पुन्हा प्रयत्न करा.|बहुत कोशिशें हुईं। 15 मिनट बाद फिर कोशिश करें।
+Welcome back. Your account is active again.|पुन्हा स्वागत! तुमचे अकाउंट पुन्हा सुरू झाले.|फिर से स्वागत! आपका अकाउंट फिर चालू हो गया।
+We will email you a link to choose a new one.|नवीन पासवर्डसाठी आम्ही ईमेलवर लिंक पाठवू.|नए पासवर्ड के लिए हम ईमेल पर लिंक भेजेंगे।
+Back to login|लॉग इनकडे परत|लॉग इन पर वापस
+If this email has an account, a reset link is on its way. It works for 30 minutes.|या ईमेलचे अकाउंट असल्यास लिंक पाठवली आहे. ती ३० मिनिटे चालते.|अगर इस ईमेल का अकाउंट है तो लिंक भेज दी गई है। वह 30 मिनट चलेगी।
+Send reset link|लिंक पाठवा|लिंक भेजें
+One account to find a room or post your own.|रूम शोधायला किंवा पोस्ट करायला एकच अकाउंट.|रूम खोजने या पोस्ट करने के लिए एक ही अकाउंट।
+Already registered?|आधीच नोंदणी केली आहे?|पहले से रजिस्टर हैं?
+About you|तुमच्याबद्दल|आपके बारे में
+Your studies|तुमचे शिक्षण|आपकी पढ़ाई
+Login details|लॉग इन माहिती|लॉग इन जानकारी
+Full name|पूर्ण नाव|पूरा नाम
+Name|नाव|नाम
+Email|ईमेल|ईमेल
+Mobile number|मोबाइल नंबर|मोबाइल नंबर
+Gender|लिंग|लिंग
+Date of birth|जन्मतारीख|जन्मतिथि
+College or university|कॉलेज किंवा विद्यापीठ|कॉलेज या विश्वविद्यालय
+College|कॉलेज|कॉलेज
+Course|कोर्स|कोर्स
+Branch (optional)|शाखा (ऐच्छिक)|शाखा (वैकल्पिक)
+Year (optional)|वर्ष (ऐच्छिक)|साल (वैकल्पिक)
+Not selected|निवडलेले नाही|चुना नहीं
+Current city|सध्याचे शहर|मौजूदा शहर
+We send a verification code here.|इथे आम्ही कोड पाठवतो.|यहां हम कोड भेजते हैं।
+8 or more characters, with a letter and a number.|८ किंवा जास्त अक्षरे, त्यात एक अक्षर आणि एक अंक.|8 या ज़्यादा अक्षर, जिनमें एक अक्षर और एक अंक हो।
+Use at least 8 characters.|किमान ८ अक्षरे वापरा.|कम से कम 8 अक्षर रखें।
+Use at least one letter and one number.|किमान एक अक्षर आणि एक अंक वापरा.|कम से कम एक अक्षर और एक अंक रखें।
+Confirm password|पासवर्ड पुन्हा टाका|पासवर्ड दोबारा डालें
+Passwords do not match.|पासवर्ड जुळत नाहीत.|पासवर्ड मेल नहीं खाते।
+Password:|पासवर्ड:|पासवर्ड:
+Weak|कमकुवत|कमज़ोर
+Good|चांगला|अच्छा
+Strong|मजबूत|मज़बूत
+I accept the|मला मान्य आहेत:|मुझे मंज़ूर हैं:
+terms and privacy policy|अटी आणि गोपनीयता धोरण|शर्तें और गोपनीयता नीति
+Accept the terms to register.|नोंदणीसाठी अटी मान्य करा.|रजिस्टर करने के लिए शर्तें मानें।
+You must be at least 16 years old.|तुमचे वय किमान १६ असावे.|आपकी उम्र कम से कम 16 होनी चाहिए।
+Enter a valid email address.|योग्य ईमेल टाका.|सही ईमेल डालें।
+Enter a 10-digit Indian mobile number.|१० अंकी मोबाइल नंबर टाका.|10 अंकों का मोबाइल नंबर डालें।
+This email already has an account. Log in instead.|या ईमेलचे अकाउंट आधीच आहे. लॉग इन करा.|इस ईमेल का अकाउंट पहले से है। लॉग इन करें।
+This mobile number already has an account. Log in instead.|या मोबाइल नंबरचे अकाउंट आधीच आहे. लॉग इन करा.|इस मोबाइल नंबर का अकाउंट पहले से है। लॉग इन करें।
+Reset password|पासवर्ड बदला|पासवर्ड बदलें
+Choose a new password|नवीन पासवर्ड निवडा|नया पासवर्ड चुनें
+New password|नवीन पासवर्ड|नया पासवर्ड
+Current password|सध्याचा पासवर्ड|मौजूदा पासवर्ड
+Change password|पासवर्ड बदला|पासवर्ड बदलें
+This logs you out on every device.|यामुळे सर्व डिव्हाइसवर लॉग आउट होईल.|इससे सभी डिवाइस पर लॉग आउट होगा।
+Password changed. Log in with the new one.|पासवर्ड बदलला. नवीन पासवर्डने लॉग इन करा.|पासवर्ड बदल गया। नए पासवर्ड से लॉग इन करें।
+Password changed. Other devices are logged out.|पासवर्ड बदलला. इतर डिव्हाइस लॉग आउट झाले.|पासवर्ड बदल गया। दूसरे डिवाइस लॉग आउट हो गए।
+That password is not correct.|पासवर्ड चुकीचा आहे.|पासवर्ड गलत है।
+Verify your email|ईमेलची पडताळणी करा|ईमेल सत्यापित करें
+Verify email|ईमेल पडताळा|ईमेल सत्यापित करें
+Enter the 6-digit code sent to|६ अंकी कोड टाका. तो इथे पाठवला आहे:|6 अंकों का कोड डालें। वह यहां भेजा गया है:
+Verification code|पडताळणी कोड|सत्यापन कोड
+Do this later|नंतर करा|बाद में करें
+Send a new code|नवीन कोड पाठवा|नया कोड भेजें
+Send a new code in {0}s|{0} सेकंदांनी नवीन कोड पाठवा|{0} सेकंड में नया कोड भेजें
+New code sent|नवीन कोड पाठवला|नया कोड भेज दिया
+That code is not correct.|कोड चुकीचा आहे.|कोड गलत है।
+This code has expired. Ask for a new one.|कोडची मुदत संपली. नवीन कोड मागवा.|कोड का समय समाप्त हो गया। नया कोड मंगाएं।
+Enter the 6-digit code.|६ अंकी कोड टाका.|6 अंकों का कोड डालें।
+Email verified|ईमेल पडताळला|ईमेल सत्यापित
+Find a room|रूम शोधा|रूम खोजें
+City, area, PIN code or college|शहर, भाग, पिन कोड किंवा कॉलेज|शहर, इलाका, पिन कोड या कॉलेज
+Search|शोधा|खोजें
+Filters|फिल्टर|फ़िल्टर
+{0} room|{0} रूम|{0} रूम
+{0} rooms|{0} रूम्स|{0} रूम
+Sort by|क्रम|क्रम
+Latest|नवीन आधी|नए पहले
+Lowest rent|कमी भाडे|कम किराया
+Highest rent|जास्त भाडे|ज़्यादा किराया
+Lowest deposit|कमी डिपॉझिट|कम डिपॉज़िट
+Nearest to me|माझ्या जवळचे|मेरे पास
+Grid view|ग्रिड|ग्रिड
+List view|यादी|सूची
+Any|कोणतेही|कोई भी
+Verified rooms only|फक्त पडताळलेल्या रूम्स|सिर्फ़ सत्यापित रूम
+Room type|रूमचा प्रकार|रूम का प्रकार
+Min rent (₹)|किमान भाडे (₹)|न्यूनतम किराया (₹)
+Max rent (₹)|कमाल भाडे (₹)|अधिकतम किराया (₹)
+Max deposit (₹)|कमाल डिपॉझिट (₹)|अधिकतम डिपॉज़िट (₹)
+For|कोणासाठी|किसके लिए
+Furnishing|फर्निचर|फर्नीचर
+Food|जेवण|खाना
+Available by|या तारखेपर्यंत उपलब्ध|इस तारीख तक उपलब्ध
+Max distance from college (km)|कॉलेजपासून कमाल अंतर (किमी)|कॉलेज से अधिकतम दूरी (किमी)
+Facilities|सुविधा|सुविधाएं
+No rooms match|जुळणारी रूम नाही|कोई मिलता रूम नहीं
+Clear search and filters|शोध आणि फिल्टर पुसा|खोज और फ़िल्टर हटाएं
+Try a nearby area, a higher rent or fewer facilities.|जवळचा भाग, जास्त भाडे किंवा कमी सुविधा निवडून पहा.|पास का इलाका, ज़्यादा किराया या कम सुविधाएं चुनकर देखें।
+Close filters|फिल्टर बंद करा|फ़िल्टर बंद करें
+Show|दाखवा|दिखाएं
+Distances are approximate, measured in a straight line from you.|अंतर अंदाजे आहे, तुमच्यापासून सरळ रेषेत मोजलेले.|दूरी अनुमानित है, आपसे सीधी रेखा में नापी गई।
+Location is blocked or unavailable.|लोकेशन बंद आहे किंवा मिळत नाही.|लोकेशन बंद है या मिल नहीं रही।
+Room details|रूमची माहिती|रूम की जानकारी
+Beds free|रिकामे बेड|खाली बेड
+Living there now|सध्या राहणारे|अभी रहने वाले
+No one|कोणी नाही|कोई नहीं
+Available from|उपलब्ध|उपलब्ध
+Now|आत्ता|अभी
+Suits|योग्य|उपयुक्त
+Smoking|धूम्रपान|धूम्रपान
+Sleep|झोप|नींद
+Near college|कॉलेजजवळ|कॉलेज के पास
+Distance to college|कॉलेजपर्यंत अंतर|कॉलेज तक दूरी
+About this room|या रूमबद्दल|इस रूम के बारे में
+Location|पत्ता|पता
+Not added yet|अजून दिलेला नाही|अभी नहीं दिया
+Not added|दिलेले नाही|नहीं दिया
+The student has chosen to show only the approximate area. Ask for the address before visiting.|विद्यार्थ्याने फक्त अंदाजे भाग दाखवला आहे. भेट देण्यापूर्वी पत्ता विचारा.|छात्र ने सिर्फ़ अनुमानित इलाका दिखाया है। जाने से पहले पता पूछें।
+Other students see only the area and an approximate map position.|इतर विद्यार्थ्यांना फक्त भाग आणि नकाशावर अंदाजे जागा दिसते.|दूसरे छात्रों को सिर्फ़ इलाका और नक्शे पर अनुमानित जगह दिखती है।
+Open in Google Maps|Google Maps मध्ये उघडा|Google Maps में खोलें
+Rent|भाडे|किराया
+Deposit|डिपॉझिट|डिपॉज़िट
+Maintenance|देखभाल खर्च|रखरखाव
+Electricity|वीज|बिजली
+Water|पाणी|पानी
+Brokerage|ब्रोकरेज|ब्रोकरेज
+Other charges|इतर खर्च|अन्य खर्च
+None|नाही|नहीं
+Posted by you|तुम्ही पोस्ट केली|आपने पोस्ट किया
+Email not verified|ईमेल पडताळलेला नाही|ईमेल सत्यापित नहीं
+College email verified|कॉलेज ईमेल पडताळला|कॉलेज ईमेल सत्यापित
+Student ID checked|विद्यार्थी ओळखपत्र तपासले|छात्र पहचान पत्र जांचा गया
+Finish and publish|पूर्ण करून पोस्ट करा|पूरा करके पोस्ट करें
+Edit room|रूम बदला|रूम बदलें
+Call {0}|{0} वर कॉल करा|{0} पर कॉल करें
+This student has not shared a phone number. Use chat instead.|विद्यार्थ्याने फोन नंबर दाखवलेला नाही. चॅट वापरा.|छात्र ने फोन नंबर नहीं दिखाया। चैट इस्तेमाल करें।
+This room is not open now, so the phone number is hidden.|ही रूम सध्या उपलब्ध नाही, म्हणून फोन नंबर लपवला आहे.|यह रूम अभी उपलब्ध नहीं है, इसलिए फोन नंबर छिपा है।
+Chat on RoomVacancy24|RoomVacancy24 वर चॅट करा|RoomVacancy24 पर चैट करें
+Ask to visit|भेटीची वेळ मागा|देखने का समय मांगें
+Request sent|विनंती पाठवली|अनुरोध भेजा गया
+Request accepted|विनंती मान्य|अनुरोध स्वीकृत
+Visit confirmed|भेट ठरली|मुलाकात तय
+Share room|रूम शेअर करा|रूम शेयर करें
+Link copied|लिंक कॉपी झाली|लिंक कॉपी हो गई
+QR code|QR कोड|QR कोड
+Print it for a notice board. Students scan it, log in and see the room.|नोटीस बोर्डसाठी प्रिंट करा. विद्यार्थी स्कॅन करून लॉग इन करतात आणि रूम पाहतात.|नोटिस बोर्ड के लिए प्रिंट करें। छात्र स्कैन करके लॉग इन करते हैं और रूम देखते हैं।
+Visit the room before paying.|पैसे देण्यापूर्वी रूम पहा.|पैसे देने से पहले रूम देखें।
+Report room|रूमची तक्रार करा|रूम की शिकायत करें
+This room is no longer listed.|ही रूम आता उपलब्ध नाही.|यह रूम अब उपलब्ध नहीं है।
+This is a preview of your draft. Other students cannot see it.|हा तुमच्या ड्राफ्टचा नमुना आहे. इतरांना दिसत नाही.|यह आपके ड्राफ्ट का नमूना है। दूसरों को नहीं दिखता।
+We are checking this room. Students can see it after it is approved.|आम्ही ही रूम तपासत आहोत. मंजुरीनंतर विद्यार्थ्यांना दिसेल.|हम यह रूम जांच रहे हैं। मंज़ूरी के बाद छात्रों को दिखेगा।
+Contact {0}|{0} यांना संपर्क|{0} से संपर्क
+before sending a request.|मग विनंती पाठवा.|फिर अनुरोध भेजें।
+Visit the room|रूम पाहायची आहे|रूम देखना है
+Just interested|फक्त रस आहे|सिर्फ़ रुचि है
+Date and time|तारीख आणि वेळ|तारीख और समय
+Choose a date and time.|तारीख आणि वेळ निवडा.|तारीख और समय चुनें।
+Choose a time in the future.|पुढची वेळ निवडा.|आगे का समय चुनें।
+Message (optional)|मेसेज (ऐच्छिक)|मैसेज (वैकल्पिक)
+They will see your name, photo and college.|त्यांना तुमचे नाव, फोटो आणि कॉलेज दिसेल.|उन्हें आपका नाम, फोटो और कॉलेज दिखेगा।
+Send request|विनंती पाठवा|अनुरोध भेजें
+Post your vacancy|तुमची रूम पोस्ट करा|अपना रूम पोस्ट करें
+Verify your email first|आधी ईमेलची पडताळणी करा|पहले ईमेल सत्यापित करें
+This helps keep fake rooms off RoomVacancy24.|यामुळे खोट्या रूम्स रोखता येतात.|इससे नकली रूम रोकने में मदद मिलती है।
+We check each room before students can see it.|विद्यार्थ्यांना दिसण्यापूर्वी आम्ही प्रत्येक रूम तपासतो.|छात्रों को दिखने से पहले हम हर रूम जांचते हैं।
+Changing the address, room type or photos removes the Verified badge.|पत्ता, रूमचा प्रकार किंवा फोटो बदलल्यास पडताळणी बॅज जातो.|पता, रूम का प्रकार या फोटो बदलने पर सत्यापित बैज हट जाता है।
+Basic details|मूळ माहिती|मूल जानकारी
+Title|शीर्षक|शीर्षक
+For example: 1 bed free in 2 BHK near COEP|उदाहरण: COEP जवळ 2 BHK मध्ये 1 बेड रिकामा|उदाहरण: COEP के पास 2 BHK में 1 बेड खाली
+Enter a title (at least 5 characters).|शीर्षक लिहा (किमान ५ अक्षरे).|शीर्षक लिखें (कम से कम 5 अक्षर)।
+Beds free (roommates needed)|रिकामे बेड (हवे असलेले रूममेट)|खाली बेड (चाहिए रूममेट)
+Students living there now|सध्या राहणारे विद्यार्थी|अभी रहने वाले छात्र
+Description|माहिती|विवरण
+House rules, the building, who lives there.|घराचे नियम, इमारत, कोण राहते.|घर के नियम, इमारत, कौन रहता है।
+City|शहर|शहर
+Area|भाग|इलाका
+Building and street|इमारत आणि रस्ता|इमारत और सड़क
+PIN code|पिन कोड|पिन कोड
+State|राज्य|राज्य
+Nearest college|जवळचे कॉलेज|सबसे पास का कॉलेज
+Distance to college (km)|कॉलेजपर्यंत अंतर (किमी)|कॉलेज तक दूरी (किमी)
+Tap the map to mark the room.|रूमची जागा दाखवण्यासाठी नकाशावर टॅप करा.|रूम की जगह दिखाने के लिए नक्शे पर टैप करें।
+Pin placed. Drag it or tap the map to move it.|पिन लावली. हलवण्यासाठी ओढा किंवा नकाशावर टॅप करा.|पिन लग गई। हटाने के लिए खींचें या नक्शे पर टैप करें।
+Remove pin|पिन काढा|पिन हटाएं
+Use my location|माझे लोकेशन वापरा|मेरी लोकेशन इस्तेमाल करें
+Show the exact address and pin to registered students|नोंदणीकृत विद्यार्थ्यांना अचूक पत्ता आणि पिन दाखवा|रजिस्टर्ड छात्रों को सही पता और पिन दिखाएं
+If off, they see only the area and an approximate position.|बंद असल्यास त्यांना फक्त भाग आणि अंदाजे जागा दिसते.|बंद होने पर उन्हें सिर्फ़ इलाका और अनुमानित जगह दिखती है।
+Rent and charges|भाडे आणि खर्च|किराया और खर्च
+Rent per person, per month (₹)|प्रति व्यक्ती मासिक भाडे (₹)|प्रति व्यक्ति मासिक किराया (₹)
+Deposit per person (₹)|प्रति व्यक्ती डिपॉझिट (₹)|प्रति व्यक्ति डिपॉज़िट (₹)
+Maintenance per month (₹)|मासिक देखभाल खर्च (₹)|मासिक रखरखाव (₹)
+Electricity per month (₹)|मासिक वीज (₹)|मासिक बिजली (₹)
+Water per month (₹)|मासिक पाणी (₹)|मासिक पानी (₹)
+Brokerage, one time (₹)|ब्रोकरेज, एकदाच (₹)|ब्रोकरेज, एक बार (₹)
+Other charges (₹)|इतर खर्च (₹)|अन्य खर्च (₹)
+Who you are looking for|तुम्हाला कोण हवे आहे|आपको कौन चाहिए
+Sleep schedule|झोपेची वेळ|सोने का समय
+Dates and contact|तारखा आणि संपर्क|तारीखें और संपर्क
+Leave empty if it is free now.|आत्ता रिकामी असल्यास रिकामे सोडा.|अभी खाली हो तो खाली छोड़ें।
+Stop showing after|या तारखेनंतर दाखवू नका|इस तारीख के बाद न दिखाएं
+Leave empty to keep it open.|सुरू ठेवायची असल्यास रिकामे सोडा.|चालू रखना हो तो खाली छोड़ें।
+Show my mobile number to registered students|नोंदणीकृत विद्यार्थ्यांना माझा मोबाइल नंबर दाखवा|रजिस्टर्ड छात्रों को मेरा मोबाइल नंबर दिखाएं
+Turn this on so students can call or WhatsApp you. It is hidden once the room is filled.|सुरू केल्यास विद्यार्थी कॉल किंवा WhatsApp करू शकतात. रूम भरल्यावर नंबर लपतो.|चालू करने पर छात्र कॉल या WhatsApp कर सकते हैं। रूम भरने पर नंबर छिप जाता है।
+Photos and video|फोटो आणि व्हिडिओ|फोटो और वीडियो
+Add photos|फोटो जोडा|फोटो जोड़ें
+Add photos or a video|फोटो किंवा व्हिडिओ जोडा|फोटो या वीडियो जोड़ें
+Adding…|जोडत आहे…|जोड़ रहे हैं…
+Main photo|मुख्य फोटो|मुख्य फोटो
+Make main photo|मुख्य फोटो करा|मुख्य फोटो बनाएं
+Choose a photo|फोटो निवडा|फोटो चुनें
+Choose another photo|दुसरा फोटो निवडा|दूसरा फोटो चुनें
+That photo could not be opened. Use a JPG or PNG.|फोटो उघडला नाही. JPG किंवा PNG वापरा.|फोटो नहीं खुला। JPG या PNG इस्तेमाल करें।
+Publish room|रूम पोस्ट करा|रूम पोस्ट करें
+Save changes|बदल सेव्ह करा|बदलाव सेव करें
+Save draft and preview|ड्राफ्ट सेव्ह करून पहा|ड्राफ्ट सेव करके देखें
+Room published|रूम पोस्ट झाली|रूम पोस्ट हो गया
+Changes saved|बदल सेव्ह झाले|बदलाव सेव हो गए
+Draft saved|ड्राफ्ट सेव्ह झाला|ड्राफ्ट सेव हो गया
+Sent for approval. We will tell you when it is live.|मंजुरीसाठी पाठवली. सुरू झाल्यावर आम्ही कळवू.|मंज़ूरी के लिए भेजा गया। चालू होने पर हम बताएंगे।
+Not approved:|मंजूर नाही:|मंज़ूर नहीं:
+Edit the room to send it again.|पुन्हा पाठवण्यासाठी रूममध्ये बदल करा.|फिर भेजने के लिए रूम में बदलाव करें।
+Pause|थांबवा|रोकें
+Mark as filled|भरली म्हणून नोंदवा|भर गया दर्ज करें
+Open again|पुन्हा सुरू करा|फिर चालू करें
+Room is open again|रूम पुन्हा सुरू झाली|रूम फिर चालू हो गया
+Room paused. Students cannot find it now.|रूम थांबवली. आता विद्यार्थ्यांना दिसणार नाही.|रूम रोक दिया। अब छात्रों को नहीं दिखेगा।
+Marked as filled|भरली म्हणून नोंदवली|भर गया दर्ज हुआ
+Room deleted|रूम हटवली|रूम हटा दिया
+Finish draft|ड्राफ्ट पूर्ण करा|ड्राफ्ट पूरा करें
+Verify|पडताळा|सत्यापित करें
+You have not posted a room|तुम्ही अजून रूम पोस्ट केली नाही|आपने अभी रूम पोस्ट नहीं किया
+Have a free bed? Post it and students can call you.|बेड रिकामा आहे? पोस्ट करा, विद्यार्थी तुम्हाला कॉल करतील.|बेड खाली है? पोस्ट करें, छात्र आपको कॉल करेंगे।
+Delete this room?|ही रूम हटवायची?|यह रूम हटाएं?
+Delete room|रूम हटवा|रूम हटाएं
+” and its photos will be removed. This cannot be undone.|” आणि तिचे फोटो हटतील. हे परत आणता येणार नाही.|” और उसके फोटो हट जाएंगे। यह वापस नहीं आएगा।
+Recently viewed|नुकत्याच पाहिलेल्या|हाल में देखे
+Nothing here yet|इथे अजून काही नाही|यहां अभी कुछ नहीं
+Rooms you open appear here. Only you can see this.|तुम्ही उघडलेल्या रूम्स इथे दिसतात. हे फक्त तुम्हाला दिसते.|आपके खोले रूम यहां दिखते हैं। यह सिर्फ़ आपको दिखता है।
+Nothing saved yet|अजून काही सेव्ह केलेले नाही|अभी कुछ सेव नहीं किया
+Tap the heart on a room to keep it here.|रूम इथे ठेवण्यासाठी तिच्यावरील हार्टवर टॅप करा.|रूम यहां रखने के लिए उसके दिल पर टैप करें।
+New list|नवीन यादी|नई सूची
+Rename list|यादीचे नाव बदला|सूची का नाम बदलें
+Rename|नाव बदला|नाम बदलें
+Delete list|यादी हटवा|सूची हटाएं
+Delete this list?|ही यादी हटवायची?|यह सूची हटाएं?
+The rooms in it stay saved.|त्यातल्या रूम्स सेव्ह राहतात.|उसके रूम सेव रहते हैं।
+List|यादी|सूची
+No list|यादी नाही|कोई सूची नहीं
+All ({0})|सर्व ({0})|सभी ({0})
+Moved|हलवली|बदल दिया
+For example: Near college|उदाहरण: कॉलेजजवळ|उदाहरण: कॉलेज के पास
+This list is empty. Choose it on a saved room to add the room.|ही यादी रिकामी आहे. सेव्ह केलेल्या रूमवर ही यादी निवडा.|यह सूची खाली है। सेव किए रूम पर यह सूची चुनें।
+Compare|तुलना करा|तुलना करें
+Tick 2 to 4 rooms to compare them.|तुलनेसाठी २ ते ४ रूम्स निवडा.|तुलना के लिए 2 से 4 रूम चुनें।
+{0} rooms chosen|{0} रूम्स निवडल्या|{0} रूम चुने
+Compare up to 4 rooms.|जास्तीत जास्त ४ रूम्सची तुलना करा.|ज़्यादा से ज़्यादा 4 रूम की तुलना करें।
+Compare rooms|रूम्सची तुलना|रूम की तुलना
+The lowest value in a row is marked.|प्रत्येक ओळीतली सर्वात कमी किंमत दाखवली आहे.|हर पंक्ति की सबसे कम कीमत दिखाई गई है।
+Lowest|सर्वात कमी|सबसे कम
+Rent with monthly charges|मासिक खर्चासह भाडे|मासिक खर्च सहित किराया
+Rating|रेटिंग|रेटिंग
+No reviews|रिव्ह्यू नाहीत|रिव्यू नहीं
+Status|स्थिती|स्थिति
+Not given|दिलेले नाही|नहीं दिया
+Nothing to compare|तुलनेसाठी काही नाही|तुलना के लिए कुछ नहीं
+Tick 2 to 4 saved rooms, then choose Compare.|२ ते ४ सेव्ह केलेल्या रूम्स निवडा, मग तुलना करा दाबा.|2 से 4 सेव किए रूम चुनें, फिर तुलना करें दबाएं।
+Sent|पाठवलेल्या|भेजे गए
+Roommates|रूममेट|रूममेट
+My rooms ({0})|माझ्या रूम्स ({0})|मेरे रूम ({0})
+Roommates ({0})|रूममेट ({0})|रूममेट ({0})
+Waiting|वाट पाहत आहे|इंतज़ार
+Accepted|मान्य|स्वीकृत
+Declined|नाकारली|अस्वीकृत
+Visit done|भेट झाली|मुलाकात हुई
+Cancelled|रद्द|रद्द
+Selected as roommate|रूममेट म्हणून निवडले|रूममेट चुना गया
+Needs your answer|तुमचे उत्तर हवे|आपका जवाब चाहिए
+Confirm visit|भेट पक्की करा|मुलाकात पक्की करें
+Accept|मान्य करा|स्वीकार करें
+Decline|नाकारा|मना करें
+Request declined|विनंती नाकारली|अनुरोध अस्वीकृत
+Suggest another time|दुसरी वेळ सुचवा|दूसरा समय सुझाएं
+Suggest a visit time|भेटीची वेळ सुचवा|मुलाकात का समय सुझाएं
+Visit is done|भेट झाली|मुलाकात हो गई
+I visited|मी रूम पाहिली|मैंने रूम देखा
+Marked as done|झाली म्हणून नोंदवली|हो गई दर्ज हुआ
+Marked as done. You can write a review now.|नोंदवले. आता तुम्ही रिव्ह्यू लिहू शकता.|दर्ज हुआ। अब आप रिव्यू लिख सकते हैं।
+Write a review|रिव्ह्यू लिहा|रिव्यू लिखें
+Select as roommate|रूममेट म्हणून निवडा|रूममेट चुनें
+Undo selection|निवड रद्द करा|चुनाव रद्द करें
+Student selected|विद्यार्थी निवडला|छात्र चुना गया
+Agree to this time|ही वेळ मान्य|यह समय मंज़ूर
+Change time|वेळ बदला|समय बदलें
+Time sent|वेळ पाठवली|समय भेजा गया
+Wants to visit|रूम पाहायची आहे:|रूम देखना चाहते हैं:
+Interested in|रस आहे:|रुचि है:
+You asked to visit|तुम्ही पाहायला मागितली:|आपने देखने का अनुरोध किया:
+You are interested in|तुम्हाला रस आहे:|आपकी रुचि है:
+You suggested|तुम्ही सुचवले|आपने सुझाया
+{0} suggested|{0} यांनी सुचवले|{0} ने सुझाया
+End connection|कनेक्शन संपवा|कनेक्शन खत्म करें
+Cancel request|विनंती रद्द करा|अनुरोध रद्द करें
+You asked them to be your roommate.|तुम्ही त्यांना रूममेट होण्यास विचारले.|आपने उन्हें रूममेट बनने को कहा।
+Wants to be your roommate.|तुमचे रूममेट व्हायचे आहे.|आपके रूममेट बनना चाहते हैं।
+No requests yet|अजून विनंत्या नाहीत|अभी कोई अनुरोध नहीं
+When a student asks about your room, it appears here.|विद्यार्थ्याने तुमच्या रूमबद्दल विचारल्यावर इथे दिसेल.|जब कोई छात्र आपके रूम के बारे में पूछेगा, यहां दिखेगा।
+You have not asked to visit a room|तुम्ही अजून भेट मागितलेली नाही|आपने अभी मुलाकात नहीं मांगी
+Open a room and choose Ask to visit.|रूम उघडा आणि भेटीची वेळ मागा.|रूम खोलें और देखने का समय मांगें।
+No roommate requests|रूममेट विनंत्या नाहीत|कोई रूममेट अनुरोध नहीं
+Find roommates|रूममेट शोधा|रूममेट खोजें
+See students who match your preferences.|तुमच्या आवडीशी जुळणारे विद्यार्थी पहा.|आपकी पसंद से मिलते छात्र देखें।
+When do you want to visit?|तुम्हाला कधी भेट द्यायची आहे?|आप कब देखना चाहते हैं?
+Cancel this request?|ही विनंती रद्द करायची?|यह अनुरोध रद्द करें?
+End this connection?|हे कनेक्शन संपवायचे?|यह कनेक्शन खत्म करें?
+Request cancelled|विनंती रद्द झाली|अनुरोध रद्द हुआ
+You can send a new one later.|तुम्ही नंतर नवीन पाठवू शकता.|आप बाद में नया भेज सकते हैं।
+Students looking in your city, best match first.|तुमच्या शहरात शोधणारे विद्यार्थी, सर्वात जास्त जुळणारे आधी.|आपके शहर में खोजने वाले छात्र, सबसे ज़्यादा मिलते पहले।
+My preferences|माझी आवड|मेरी पसंद
+Add my preferences|माझी आवड भरा|अपनी पसंद भरें
+Change my preferences|माझी आवड बदला|अपनी पसंद बदलें
+What kind of roommate suits you?|तुम्हाला कसा रूममेट हवा?|आपको कैसा रूममेट चाहिए?
+Answer a few questions about budget, food and sleep. We compare them with other students in your city.|बजेट, जेवण आणि झोपेबद्दल काही प्रश्नांची उत्तरे द्या. आम्ही तुमच्या शहरातल्या विद्यार्थ्यांशी तुलना करतो.|बजट, खाने और नींद के कुछ सवालों के जवाब दें। हम आपके शहर के छात्रों से तुलना करते हैं।
+match|जुळते|मेल
+Both like|दोघांना आवडते|दोनों को पसंद
+No one in your city yet|तुमच्या शहरात अजून कोणी नाही|आपके शहर में अभी कोई नहीं
+New students appear here when they add their preferences.|नवीन विद्यार्थ्यांनी आवड भरल्यावर इथे दिसतील.|नए छात्र अपनी पसंद भरने पर यहां दिखेंगे।
+Based on {0} of {1} answers you both gave.|दोघांनी दिलेल्या {1} पैकी {0} उत्तरांवर आधारित.|दोनों के दिए {1} में से {0} जवाबों पर आधारित।
+Only {0} answers in common, too few for a percentage.|फक्त {0} समान उत्तरे, टक्केवारीसाठी कमी.|सिर्फ़ {0} साझा जवाब, प्रतिशत के लिए कम।
+Similar budget|सारखे बजेट|मिलता बजट
+Different budgets|वेगळे बजेट|अलग बजट
+Same area|एकच भाग|एक ही इलाका
+Different areas|वेगळे भाग|अलग इलाके
+Same food habits|जेवणाच्या सारख्या सवयी|खाने की एक जैसी आदतें
+Different food habits|जेवणाच्या वेगळ्या सवयी|खाने की अलग आदतें
+Same view on smoking|धूम्रपानाबद्दल एकमत|धूम्रपान पर एक राय
+Different views on smoking|धूम्रपानाबद्दल वेगळे मत|धूम्रपान पर अलग राय
+Same sleep schedule|झोपेची एकच वेळ|सोने का एक ही समय
+Different sleep schedules|झोपेची वेगळी वेळ|सोने का अलग समय
+Similar cleanliness|स्वच्छतेची सारखी सवय|सफ़ाई की मिलती आदत
+Different cleanliness|स्वच्छतेची वेगळी सवय|सफ़ाई की अलग आदत
+Same college|एकच कॉलेज|एक ही कॉलेज
+Different colleges|वेगळी कॉलेजेस|अलग कॉलेज
+Same course|एकच कोर्स|एक ही कोर्स
+Different courses|वेगळे कोर्स|अलग कोर्स
+Same study time|अभ्यासाची एकच वेळ|पढ़ाई का एक ही समय
+Different study times|अभ्यासाची वेगळी वेळ|पढ़ाई का अलग समय
+Same room type|रूमचा एकच प्रकार|रूम का एक ही प्रकार
+Different room types|रूमचे वेगळे प्रकार|रूम के अलग प्रकार
+Moving in around the same time|जवळपास एकाच वेळी राहायला येणार|लगभग एक ही समय शिफ्ट
+Different move-in dates|राहायला येण्याच्या वेगळ्या तारखा|शिफ्ट होने की अलग तारीखें
+Roommate preferences|रूममेटबद्दल आवड|रूममेट की पसंद
+Only the city is required. Each extra answer makes the match more useful.|फक्त शहर आवश्यक आहे. जास्त उत्तरे दिल्यास जुळणी चांगली होते.|सिर्फ़ शहर ज़रूरी है। ज़्यादा जवाब देने से मेल बेहतर होता है।
+Preferences saved|आवड सेव्ह झाली|पसंद सेव हो गई
+Where and when|कुठे आणि कधी|कहां और कब
+Monthly budget (₹)|मासिक बजेट (₹)|मासिक बजट (₹)
+Moving in from|राहायला येण्याची तारीख|शिफ्ट होने की तारीख
+Daily life|दिनचर्या|दिनचर्या
+Not answered|उत्तर दिले नाही|जवाब नहीं दिया
+I do not smoke|मी धूम्रपान करत नाही|मैं धूम्रपान नहीं करता/करती
+I smoke|मी धूम्रपान करतो/करते|मैं धूम्रपान करता/करती हूं
+Early to bed|लवकर झोपतो/झोपते|जल्दी सोता/सोती हूं
+Up late|उशिरापर्यंत जागतो/जागते|देर तक जागता/जागती हूं
+Study time|अभ्यासाची वेळ|पढ़ाई का समय
+Morning|सकाळ|सुबह
+Night|रात्र|रात
+Any time|कधीही|कभी भी
+Cleanliness|स्वच्छता|सफ़ाई
+Average|मध्यम|मध्यम
+Tidy|नीटनेटके|साफ़-सुथरा
+Very tidy|खूप नीटनेटके|बहुत साफ़-सुथरा
+Hobbies|छंद|शौक
+Show me to students looking for roommates|रूममेट शोधणाऱ्यांना मला दाखवा|रूममेट खोजने वालों को मुझे दिखाएं
+Save and see matches|सेव्ह करून जुळणारे पहा|सेव करके मेल देखें
+No chats yet|अजून चॅट नाही|अभी कोई चैट नहीं
+Open a room and choose Chat, or find a roommate and send a request.|रूम उघडून चॅट निवडा, किंवा रूममेट शोधून विनंती पाठवा.|रूम खोलकर चैट चुनें, या रूममेट खोजकर अनुरोध भेजें।
+You:|तुम्ही:|आप:
+Online|ऑनलाइन|ऑनलाइन
+Offline|ऑफलाइन|ऑफ़लाइन
+All chats|सर्व चॅट|सभी चैट
+Write a message|मेसेज लिहा|मैसेज लिखें
+Message|मेसेज|मैसेज
+Add a photo|फोटो जोडा|फोटो जोड़ें
+Read|वाचले|पढ़ा
+{0} is typing…|{0} टाइप करत आहे…|{0} टाइप कर रहे हैं…
+Message removed|मेसेज काढला|मैसेज हटाया गया
+Show older messages|जुने मेसेज दाखवा|पुराने मैसेज दिखाएं
+Say hello. Never share an OTP or pay before you have visited the room.|संभाषण सुरू करा. OTP कधीही देऊ नका आणि रूम पाहण्यापूर्वी पैसे देऊ नका.|बातचीत शुरू करें। OTP कभी न दें और रूम देखने से पहले पैसे न दें।
+View profile|प्रोफाइल पहा|प्रोफाइल देखें
+Block|ब्लॉक करा|ब्लॉक करें
+Unblock|अनब्लॉक करा|अनब्लॉक करें
+Block {0}?|{0} यांना ब्लॉक करायचे?|{0} को ब्लॉक करें?
+Block this student|या विद्यार्थ्याला ब्लॉक करा|इस छात्र को ब्लॉक करें
+You will not see each other’s profile, rooms or messages. Open requests between you are cancelled. They are not told.|तुम्हाला एकमेकांची प्रोफाइल, रूम्स किंवा मेसेज दिसणार नाहीत. चालू विनंत्या रद्द होतील. त्यांना कळवले जात नाही.|आपको एक-दूसरे की प्रोफाइल, रूम या मैसेज नहीं दिखेंगे। चालू अनुरोध रद्द होंगे। उन्हें बताया नहीं जाता।
+You blocked this student.|तुम्ही या विद्यार्थ्याला ब्लॉक केले आहे.|आपने इस छात्र को ब्लॉक किया है।
+You cannot send messages in this chat.|या चॅटमध्ये मेसेज पाठवता येत नाही.|इस चैट में मैसेज नहीं भेज सकते।
+Report|तक्रार|शिकायत
+Report student|विद्यार्थ्याची तक्रार करा|छात्र की शिकायत करें
+Report this room|या रूमची तक्रार करा|इस रूम की शिकायत करें
+Report this student|या विद्यार्थ्याची तक्रार करा|इस छात्र की शिकायत करें
+Report this message|या मेसेजची तक्रार करा|इस मैसेज की शिकायत करें
+Report this review|या रिव्ह्यूची तक्रार करा|इस रिव्यू की शिकायत करें
+Report this post|या पोस्टची तक्रार करा|इस पोस्ट की शिकायत करें
+What is wrong?|काय चुकीचे आहे?|क्या गलत है?
+Fake or already taken|खोटी किंवा आधीच गेलेली|नकली या पहले से भरा
+Asking for money in advance|आगाऊ पैसे मागतात|पहले से पैसे मांगते हैं
+Rude, threatening or unsafe|उद्धट, धमकी किंवा असुरक्षित|बदतमीज़, धमकी या असुरक्षित
+Wrong details|चुकीची माहिती|गलत जानकारी
+Something else|दुसरे काही|कुछ और
+Tell us more|अधिक सांगा|और बताएं
+Our team will be able to read this one message.|आमची टीम फक्त हा एक मेसेज वाचू शकेल.|हमारी टीम सिर्फ़ यह एक मैसेज पढ़ सकेगी।
+The other student is not told who reported.|तक्रार कोणी केली हे समोरच्याला सांगितले जात नाही.|शिकायत किसने की, यह दूसरे छात्र को नहीं बताया जाता।
+Send report|तक्रार पाठवा|शिकायत भेजें
+Report sent. We will check it.|तक्रार पाठवली. आम्ही तपासू.|शिकायत भेजी गई। हम जांचेंगे।
+Reviews|रिव्ह्यू|रिव्यू
+Your rating|तुमचे रेटिंग|आपकी रेटिंग
+Your review|तुमचा रिव्ह्यू|आपका रिव्यू
+Send review|रिव्ह्यू पाठवा|रिव्यू भेजें
+Choose a rating.|रेटिंग निवडा.|रेटिंग चुनें।
+Write at least 10 characters.|किमान १० अक्षरे लिहा.|कम से कम 10 अक्षर लिखें।
+Thank you. Your review appears after we check it.|धन्यवाद. तपासल्यानंतर तुमचा रिव्ह्यू दिसेल.|धन्यवाद। जांच के बाद आपका रिव्यू दिखेगा।
+We are checking your review.|आम्ही तुमचा रिव्ह्यू तपासत आहोत.|हम आपका रिव्यू जांच रहे हैं।
+See it|पहा|देखें
+No reviews yet|अजून रिव्ह्यू नाहीत|अभी कोई रिव्यू नहीं
+No reviews yet. Students can review a room after they visit it.|अजून रिव्ह्यू नाहीत. रूम पाहिल्यानंतर विद्यार्थी रिव्ह्यू लिहू शकतात.|अभी कोई रिव्यू नहीं। रूम देखने के बाद छात्र रिव्यू लिख सकते हैं।
+No reviews yet. Students can review each other after a room visit.|अजून रिव्ह्यू नाहीत. रूम भेटीनंतर विद्यार्थी एकमेकांचा रिव्ह्यू लिहू शकतात.|अभी कोई रिव्यू नहीं। मुलाकात के बाद छात्र एक-दूसरे का रिव्यू लिख सकते हैं।
+Being checked|तपासणी सुरू|जांच जारी
+Published|प्रसिद्ध|प्रकाशित
+Not published|प्रसिद्ध नाही|प्रकाशित नहीं
+My visits|माझ्या भेटी|मेरी मुलाकातें
+After you visit a room, open it to write a review.|रूम पाहिल्यानंतर रिव्ह्यूसाठी ती उघडा.|रूम देखने के बाद रिव्यू के लिए उसे खोलें।
+Reason:|कारण:|कारण:
+Badges help other students trust you. All of these are optional except your email.|बॅजमुळे इतरांचा विश्वास वाढतो. ईमेल सोडून बाकी ऐच्छिक आहे.|बैज से दूसरों का भरोसा बढ़ता है। ईमेल के अलावा सब वैकल्पिक है।
+College email|कॉलेज ईमेल|कॉलेज ईमेल
+We send a code to the address your college gave you.|कॉलेजने दिलेल्या ईमेलवर आम्ही कोड पाठवतो.|कॉलेज के दिए ईमेल पर हम कोड भेजते हैं।
+Send code|कोड पाठवा|कोड भेजें
+Change email or resend|ईमेल बदला किंवा पुन्हा पाठवा|ईमेल बदलें या फिर भेजें
+This is not a college email we can recognise. Use your student ID card instead.|हा ओळखीचा कॉलेज ईमेल नाही. विद्यार्थी ओळखपत्र वापरा.|यह पहचाना कॉलेज ईमेल नहीं है। छात्र पहचान पत्र इस्तेमाल करें।
+Student ID card|विद्यार्थी ओळखपत्र|छात्र पहचान पत्र
+Our team compares the card with your profile.|आमची टीम ओळखपत्र तुमच्या प्रोफाइलशी तपासते.|हमारी टीम पहचान पत्र को आपकी प्रोफाइल से मिलाती है।
+Add ID card photo|ओळखपत्राचा फोटो जोडा|पहचान पत्र का फोटो जोड़ें
+If you change your name or college, this has to be checked again.|नाव किंवा कॉलेज बदलल्यास पुन्हा तपासावे लागते.|नाम या कॉलेज बदलने पर फिर जांच होगी।
+Your rooms|तुमच्या रूम्स|आपके रूम
+Your requests|तुमच्या विनंत्या|आपके अनुरोध
+Not verified|पडताळणी झाली नाही|सत्यापित नहीं
+Verify this room|ही रूम पडताळा|यह रूम सत्यापित करें
+Verify your student ID|विद्यार्थी ओळखपत्र पडताळा|छात्र पहचान पत्र सत्यापित करें
+Add a photo of a rent agreement, electricity bill or owner’s letter that shows this address.|हा पत्ता असलेला भाडेकरार, वीज बिल किंवा मालकाच्या पत्राचा फोटो जोडा.|इस पते वाला किराया समझौता, बिजली बिल या मालिक के पत्र का फोटो जोड़ें।
+Add a clear photo of your college ID card. Your name and college must be readable.|कॉलेज ओळखपत्राचा स्पष्ट फोटो जोडा. नाव आणि कॉलेज वाचता आले पाहिजे.|कॉलेज पहचान पत्र का साफ़ फोटो जोड़ें। नाम और कॉलेज पढ़ने योग्य हों।
+Cover Aadhaar, PAN and bank numbers before you take the photo. Only our team can open it, and we delete it as soon as we decide.|फोटो काढण्यापूर्वी आधार, पॅन आणि बँक नंबर झाका. फक्त आमची टीम फोटो पाहू शकते आणि निर्णयानंतर तो लगेच हटवते.|फोटो लेने से पहले आधार, पैन और बैंक नंबर ढक दें। फोटो सिर्फ़ हमारी टीम देख सकती है और फ़ैसले के बाद तुरंत हटा देती है।
+Send for checking|तपासणीसाठी पाठवा|जांच के लिए भेजें
+Sent. We will tell you the result.|पाठवले. निकाल आम्ही कळवू.|भेज दिया। नतीजा हम बताएंगे।
+Notifications|सूचना|सूचनाएं
+Mark all as read|सर्व वाचले म्हणून नोंदवा|सभी पढ़ा हुआ करें
+Nothing new|नवीन काही नाही|कुछ नया नहीं
+Requests, visits, messages and changes to saved rooms appear here.|विनंत्या, भेटी, मेसेज आणि सेव्ह रूममधले बदल इथे दिसतात.|अनुरोध, मुलाकातें, मैसेज और सेव रूम के बदलाव यहां दिखते हैं।
+Also send these by email|हे ईमेलनेही पाठवा|ये ईमेल से भी भेजें
+New-room alerts are shown only here.|नवीन रूमच्या सूचना फक्त इथेच दिसतात.|नए रूम की सूचनाएं सिर्फ़ यहां दिखती हैं।
+Get more badges|आणखी बॅज मिळवा|और बैज पाएं
+Profile {0}% complete|प्रोफाइल {0}% पूर्ण|प्रोफाइल {0}% पूरी
+% complete|% पूर्ण|% पूरी
+What you are looking for|तुम्ही काय शोधत आहात|आप क्या खोज रहे हैं
+Preferred area|हवा असलेला भाग|पसंदीदा इलाका
+Lifestyle|जीवनशैली|जीवनशैली
+About me|माझ्याबद्दल|मेरे बारे में
+Privacy|गोपनीयता|गोपनीयता
+Registered students can open my profile|नोंदणीकृत विद्यार्थी माझी प्रोफाइल उघडू शकतात|रजिस्टर्ड छात्र मेरी प्रोफाइल खोल सकते हैं
+They never see your email, mobile number or date of birth there.|तिथे ईमेल, मोबाइल नंबर किंवा जन्मतारीख कधीही दिसत नाही.|वहां ईमेल, मोबाइल नंबर या जन्मतिथि कभी नहीं दिखती।
+Save profile|प्रोफाइल सेव्ह करा|प्रोफाइल सेव करें
+Profile saved|प्रोफाइल सेव्ह झाली|प्रोफाइल सेव हो गई
+Photo updated|फोटो बदलला|फोटो बदल गया
+Joined|सामील झाले|शामिल हुए
+Blocked students|ब्लॉक केलेले विद्यार्थी|ब्लॉक किए छात्र
+Leave RoomVacancy24|RoomVacancy24 सोडा|RoomVacancy24 छोड़ें
+Deactivate to take a break, or delete everything.|थोडा ब्रेक हवा असल्यास बंद करा, किंवा सर्व हटवा.|ब्रेक के लिए बंद करें, या सब कुछ हटाएं।
+Deactivate account|अकाउंट बंद करा|अकाउंट बंद करें
+Deactivate account?|अकाउंट बंद करायचे?|अकाउंट बंद करें?
+Deactivate|बंद करा|बंद करें
+Your profile and rooms are hidden until you log in again.|पुन्हा लॉग इन करेपर्यंत प्रोफाइल आणि रूम्स लपलेल्या राहतील.|फिर लॉग इन करने तक प्रोफाइल और रूम छिपे रहेंगे।
+Delete account|अकाउंट हटवा|अकाउंट हटाएं
+Delete account for ever?|अकाउंट कायमचे हटवायचे?|अकाउंट हमेशा के लिए हटाएं?
+Your profile, rooms, photos and saved rooms are removed. This cannot be undone.|तुमची प्रोफाइल, रूम्स, फोटो आणि सेव्ह रूम्स हटतील. हे परत आणता येणार नाही.|आपकी प्रोफाइल, रूम, फोटो और सेव रूम हट जाएंगे। यह वापस नहीं आएगा।
+Your password|तुमचा पासवर्ड|आपका पासवर्ड
+Expenses|खर्च|खर्च
+Split calculator|वाटणी कॅल्क्युलेटर|बंटवारा कैलकुलेटर
+My budget|माझे बजेट|मेरा बजट
+Month|महिना|महीना
+Show all|सर्व दाखवा|सभी दिखाएं
+This month|हा महिना|यह महीना
+All time|आजपर्यंत|अब तक
+your share of|तुमचा वाटा, एकूण|आपका हिस्सा, कुल
+. You paid|. तुम्ही दिले|. आपने दिए
+Who owes whom|कोण कोणाला देणे आहे|किसे किसको देना है
+owes you|तुम्हाला देणे आहे|आपको देने हैं
+gets from you|तुमच्याकडून घेणे आहे|आपसे लेने हैं
+Settle up|हिशोब मिटवा|हिसाब चुकाएं
+Settle up?|हिशोब मिटवायचा?|हिसाब चुकाएं?
+Settled|हिशोब मिटला|हिसाब चुक गया
+Mark as paid|दिले म्हणून नोंदवा|दिया दर्ज करें
+This marks every open share between you and|यामुळे तुमच्या आणि या व्यक्तीमधले सर्व बाकी वाटे दिले म्हणून नोंदतील:|इससे आपके और इस व्यक्ति के बीच के सभी बाकी हिस्से चुकाए दर्ज होंगे:
+as paid. RoomVacancy24 does not move money. Pay each other first.|. RoomVacancy24 पैसे पाठवत नाही. आधी एकमेकांना पैसे द्या.|. RoomVacancy24 पैसे नहीं भेजता। पहले एक-दूसरे को पैसे दें।
+Nothing is open. You are all settled.|काही बाकी नाही. सर्व हिशोब पूर्ण.|कुछ बाकी नहीं। पूरा हिसाब साफ़।
+To pay|द्यायचे आहे|देना है
+Due|मुदत|अंतिम तारीख
+Was due|मुदत होती|अंतिम तारीख थी
+Add expense|खर्च जोडा|खर्च जोड़ें
+Edit expense|खर्च बदला|खर्च बदलें
+Save expense|खर्च सेव्ह करा|खर्च सेव करें
+Expense saved|खर्च सेव्ह झाला|खर्च सेव हो गया
+Expense deleted|खर्च हटवला|खर्च हटा दिया
+Delete this expense?|हा खर्च हटवायचा?|यह खर्च हटाएं?
+It is removed for everyone who shares it.|वाटणीतल्या सर्वांसाठी तो हटतो.|हिस्सेदार सभी के लिए यह हट जाता है।
+Add again next month|पुढच्या महिन्यासाठी पुन्हा जोडा|अगले महीने के लिए फिर जोड़ें
+Paid by|कोणी दिले:|किसने दिए:
+Paid|दिले|दिया
+Not paid|बाकी|बाकी
+Mark paid|दिले नोंदवा|दिया दर्ज करें
+Undo|मागे घ्या|वापस लें
+You|तुम्ही|आप
+you|तुम्ही|आप
+No expenses yet|अजून खर्च नाही|अभी कोई खर्च नहीं
+Add rent, groceries or a bill and split it with your roommates.|भाडे, किराणा किंवा बिल जोडा आणि रूममेटसोबत वाटून घ्या.|किराया, किराना या बिल जोड़ें और रूममेट के साथ बांटें।
+To split with a roommate, connect first:|रूममेटसोबत वाटण्यासाठी आधी कनेक्ट व्हा:|रूममेट के साथ बांटने के लिए पहले कनेक्ट हों:
+send a roommate request|रूममेट विनंती पाठवा|रूममेट अनुरोध भेजें
+What was it for?|कशासाठी?|किसके लिए?
+Total (₹)|एकूण (₹)|कुल (₹)
+Type|प्रकार|प्रकार
+Who paid?|कोणी पैसे दिले?|किसने पैसे दिए?
+Date|तारीख|तारीख
+Pay back by (optional)|या तारखेपर्यंत द्या (ऐच्छिक)|इस तारीख तक दें (वैकल्पिक)
+We remind your roommates the day before.|आदल्या दिवशी आम्ही रूममेटना आठवण करतो.|एक दिन पहले हम रूममेट को याद दिलाते हैं।
+Shared by|कोणात वाटायचे|किनमें बांटना है
+Split equally|समान वाटणी|बराबर बांटें
+Enter each share|प्रत्येकाचा वाटा टाका|हर एक का हिस्सा डालें
+The shares add up.|वाटे बरोबर जुळले.|हिस्से सही जुड़ गए।
+{0} still to share|{0} वाटायचे बाकी|{0} बांटना बाकी
+{0} too much|{0} जास्त|{0} ज़्यादा
+The shares must add up to the total.|वाट्यांची बेरीज एकूण इतकी हवी.|हिस्सों का जोड़ कुल के बराबर होना चाहिए।
+Groceries|किराणा|किराना
+Cleaning|साफसफाई|सफ़ाई
+Wi-Fi|वाय-फाय|वाई-फाई
+Totals for the whole room|संपूर्ण रूमचे एकूण|पूरे रूम का कुल
+Rent (₹)|भाडे (₹)|किराया (₹)
+Deposit (₹)|डिपॉझिट (₹)|डिपॉज़िट (₹)
+Electricity bill (₹)|वीज बिल (₹)|बिजली बिल (₹)
+Rent and deposit are split equally. Electricity is split by the days each person stayed.|भाडे आणि डिपॉझिट समान वाटले जाते. वीज राहिलेल्या दिवसांनुसार वाटली जाते.|किराया और डिपॉज़िट बराबर बंटते हैं। बिजली रहने के दिनों के हिसाब से बंटती है।
+Person {0}|व्यक्ती {0}|व्यक्ति {0}
+Days|दिवस|दिन
+Monthly|मासिक|मासिक
+Add person|व्यक्ती जोडा|व्यक्ति जोड़ें
+This calculator does not save anything. To keep a record, add an expense.|हा कॅल्क्युलेटर काही सेव्ह करत नाही. नोंद ठेवण्यासाठी खर्च जोडा.|यह कैलकुलेटर कुछ सेव नहीं करता। रिकॉर्ड के लिए खर्च जोड़ें।
+Plan one month|एका महिन्याचे नियोजन|एक महीने की योजना
+Only you can see this.|हे फक्त तुम्हाला दिसते.|यह सिर्फ़ आपको दिखता है।
+Money you get each month (₹)|दरमहा मिळणारे पैसे (₹)|हर महीने मिलने वाले पैसे (₹)
+Food (₹)|जेवण (₹)|खाना (₹)
+Travel (₹)|प्रवास (₹)|यात्रा (₹)
+Electricity, Wi-Fi, phone (₹)|वीज, वाय-फाय, फोन (₹)|बिजली, वाई-फाई, फोन (₹)
+Books and fees (₹)|पुस्तके आणि फी (₹)|किताबें और फ़ीस (₹)
+Other (₹)|इतर (₹)|अन्य (₹)
+Spending|खर्च|खर्च
+Left over|शिल्लक|बचत
+Short by|कमी पडतात|कम पड़ते हैं
+Save budget|बजेट सेव्ह करा|बजट सेव करें
+Budget saved|बजेट सेव्ह झाले|बजट सेव हो गया
+Checklist|चेकलिस्ट|चेकलिस्ट
+Moving checklist|राहायला जाण्याची चेकलिस्ट|शिफ्ट होने की चेकलिस्ट
+Start my checklist|चेकलिस्ट सुरू करा|चेकलिस्ट शुरू करें
+We add the usual steps. You can tick, add and delete.|आम्ही नेहमीच्या गोष्टी जोडतो. तुम्ही टिक, जोड आणि हटवू शकता.|हम आम चीज़ें जोड़ते हैं। आप टिक, जोड़ और हटा सकते हैं।
+{0} of {1} done|{1} पैकी {0} पूर्ण|{1} में से {0} पूरे
+of|/|/
+done|पूर्ण|पूरे
+Add a step|नवीन गोष्ट जोडा|नई चीज़ जोड़ें
+Visit the room in daylight|दिवसा रूम पहा|दिन में रूम देखें
+Meet the roommates and the owner|रूममेट आणि मालकाला भेटा|रूममेट और मालिक से मिलें
+Check water, electricity and phone signal|पाणी, वीज आणि फोन सिग्नल तपासा|पानी, बिजली और फोन सिग्नल जांचें
+Agree on rent, deposit and what they cover|भाडे, डिपॉझिट आणि त्यात काय येते ते ठरवा|किराया, डिपॉज़िट और उसमें क्या शामिल है, तय करें
+Read and sign the rent agreement|भाडेकरार वाचून सही करा|किराया समझौता पढ़कर साइन करें
+Pay by UPI or bank and keep the receipt|UPI किंवा बँकेने पैसे द्या आणि पावती ठेवा|UPI या बैंक से पैसे दें और रसीद रखें
+Take photos of the room and any damage|रूमचे आणि नुकसानीचे फोटो काढा|रूम और नुकसान की फोटो लें
+Note the electricity meter reading|वीज मीटरचे रीडिंग लिहून ठेवा|बिजली मीटर की रीडिंग लिख लें
+Complete police tenant verification|पोलीस भाडेकरू पडताळणी पूर्ण करा|पुलिस किरायेदार सत्यापन पूरा करें
+Get your keys|चाव्या घ्या|चाबियां लें
+Tell your family the new address|घरच्यांना नवीन पत्ता सांगा|घरवालों को नया पता बताएं
+Bring ID copies and passport photos|ओळखपत्राच्या प्रती आणि पासपोर्ट फोटो आणा|पहचान पत्र की कॉपी और पासपोर्ट फोटो लाएं
+Roommate agreement|रूममेट करार|रूममेट समझौता
+A simple written promise between roommates. Fill it, print it and sign it. It is not saved here.|रूममेटमधला साधा लेखी करार. भरा, प्रिंट करा आणि सही करा. इथे सेव्ह होत नाही.|रूममेट के बीच सादा लिखित समझौता। भरें, प्रिंट करें और साइन करें। यहां सेव नहीं होता।
+This does not replace the rent agreement with the owner, which must be registered in Maharashtra. It is not legal advice.|हा मालकासोबतच्या भाडेकराराचा पर्याय नाही. तो करार महाराष्ट्रात नोंदणीकृत असावा लागतो. हा कायदेशीर सल्ला नाही.|यह मालिक के साथ किराया समझौते की जगह नहीं लेता, जिसका महाराष्ट्र में पंजीकरण ज़रूरी है। यह कानूनी सलाह नहीं है।
+Roommates, one name per line|रूममेट, एका ओळीत एक नाव|रूममेट, एक पंक्ति में एक नाम
+Address of the room|रूमचा पत्ता|रूम का पता
+Starts on|सुरुवात|शुरुआत
+Rent is due on day|भाड्याची तारीख (दिवस)|किराए की तारीख (दिन)
+Total rent per month (₹)|एकूण मासिक भाडे (₹)|कुल मासिक किराया (₹)
+Total deposit (₹)|एकूण डिपॉझिट (₹)|कुल डिपॉज़िट (₹)
+House rules, one per line|घराचे नियम, एका ओळीत एक|घर के नियम, एक पंक्ति में एक
+Print or save as PDF|प्रिंट करा किंवा PDF सेव्ह करा|प्रिंट करें या PDF सेव करें
+Add at least two names and the address.|किमान दोन नावे आणि पत्ता टाका.|कम से कम दो नाम और पता डालें।
+Ask other students about areas, mess, travel and moving. To list a room, use|भाग, मेस, प्रवास आणि शिफ्टिंगबद्दल इतर विद्यार्थ्यांना विचारा. रूमसाठी वापरा:|इलाके, मेस, यात्रा और शिफ्टिंग के बारे में दूसरे छात्रों से पूछें। रूम के लिए इस्तेमाल करें:
+Ask a question|प्रश्न विचारा|सवाल पूछें
+Post question|प्रश्न पोस्ट करा|सवाल पोस्ट करें
+Do not write phone numbers here. Every student can read this.|इथे फोन नंबर लिहू नका. हे सर्व विद्यार्थी वाचू शकतात.|यहां फोन नंबर न लिखें। इसे सभी छात्र पढ़ सकते हैं।
+All cities|सर्व शहरे|सभी शहर
+Answer|उत्तर द्या|जवाब दें
+1 answer|1 उत्तर|1 जवाब
+{0} answers|{0} उत्तरे|{0} जवाब
+Newer|नवीन|नए
+Older|जुने|पुराने
+No questions here yet|इथे अजून प्रश्न नाहीत|यहां अभी कोई सवाल नहीं
+Be the first to ask.|पहिला प्रश्न तुम्ही विचारा.|पहला सवाल आप पूछें।
+Your answer|तुमचे उत्तर|आपका जवाब
+Send answer|उत्तर पाठवा|जवाब भेजें
+Contact us|संपर्क करा|संपर्क करें
+Send message|मेसेज पाठवा|मैसेज भेजें
+Message received|मेसेज मिळाला|मैसेज मिल गया
+We will reply to your email address.|आम्ही तुमच्या ईमेलवर उत्तर देऊ.|हम आपके ईमेल पर जवाब देंगे।
+Before you visit|भेट देण्यापूर्वी|जाने से पहले
+Call first and ask who lives there, what the rent covers and why the bed is free.|आधी कॉल करा. तिथे कोण राहते, भाड्यात काय येते आणि बेड का रिकामा आहे ते विचारा.|पहले कॉल करें। वहां कौन रहता है, किराए में क्या शामिल है और बेड क्यों खाली है, पूछें।
+Tell a friend or family member where you are going. Take someone with you if you can.|कुठे जात आहात ते मित्राला किंवा घरी सांगा. शक्य असल्यास कोणाला सोबत न्या.|कहां जा रहे हैं, दोस्त या घर पर बताएं। हो सके तो किसी को साथ ले जाएं।
+Go during the day.|दिवसा जा.|दिन में जाएं।
+Before you pay|पैसे देण्यापूर्वी|पैसे देने से पहले
+Never pay a deposit, token or “visit fee” for a room you have not seen.|न पाहिलेल्या रूमसाठी डिपॉझिट, टोकन किंवा “व्हिजिट फी” कधीही देऊ नका.|बिना देखे रूम के लिए डिपॉज़िट, टोकन या “विज़िट फ़ीस” कभी न दें।
+Meet the owner or check the rent agreement. The person taking money should be named in it.|मालकाला भेटा किंवा भाडेकरार तपासा. पैसे घेणाऱ्याचे नाव त्यात असावे.|मालिक से मिलें या किराया समझौता जांचें। पैसे लेने वाले का नाम उसमें होना चाहिए।
+Pay by bank transfer or UPI and ask for a written receipt.|बँक किंवा UPI ने पैसे द्या आणि लेखी पावती घ्या.|बैंक या UPI से पैसे दें और लिखित रसीद लें।
+Never share an OTP, UPI PIN or password with anyone.|OTP, UPI PIN किंवा पासवर्ड कोणालाही देऊ नका.|OTP, UPI PIN या पासवर्ड किसी को न दें।
+Warning signs|धोक्याची चिन्हे|खतरे के संकेत
+Rent far below other rooms in the same area.|त्याच भागातल्या इतर रूमपेक्षा खूप कमी भाडे.|उसी इलाके के दूसरे रूम से बहुत कम किराया।
+Pressure to pay today because “others are waiting”.|“इतर थांबले आहेत” म्हणून आजच पैसे देण्याचा दबाव.|“दूसरे इंतज़ार कर रहे हैं” कहकर आज ही पैसे देने का दबाव।
+Refusing a visit or a phone call.|भेट किंवा फोन कॉलला नकार.|मिलने या फोन पर बात से मना करना।
+In an emergency|आपत्कालीन स्थितीत|आपातकाल में
+Call|कॉल करा:|कॉल करें:
+. For online payment fraud, call|. ऑनलाइन पेमेंट फसवणुकीसाठी कॉल करा:|. ऑनलाइन पेमेंट धोखाधड़ी के लिए कॉल करें:
+{0} is interested in your room|{0} यांना तुमच्या रूममध्ये रस आहे|{0} को आपके रूम में रुचि है
+{0} wants to visit your room|{0} यांना तुमची रूम पाहायची आहे|{0} आपका रूम देखना चाहते हैं
+{0} wants to be your roommate|{0} यांना तुमचे रूममेट व्हायचे आहे|{0} आपके रूममेट बनना चाहते हैं
+{0} accepted your request|{0} यांनी तुमची विनंती मान्य केली|{0} ने आपका अनुरोध स्वीकार किया
+{0} declined your request|{0} यांनी तुमची विनंती नाकारली|{0} ने आपका अनुरोध मना किया
+{0} accepted your roommate request|{0} यांनी तुमची रूममेट विनंती मान्य केली|{0} ने आपका रूममेट अनुरोध स्वीकार किया
+{0} cancelled the request|{0} यांनी विनंती रद्द केली|{0} ने अनुरोध रद्द किया
+{0} selected you as a roommate|{0} यांनी तुम्हाला रूममेट म्हणून निवडले|{0} ने आपको रूममेट चुना
+Visit confirmed for {0}|भेट ठरली: {0}|मुलाकात तय: {0}
+New message from {0}|{0} यांचा नवीन मेसेज|{0} का नया मैसेज
+New room in {0}|नवीन रूम: {0}|नया रूम: {0}
+Rent changed to {0}|भाडे बदलून {0} झाले|किराया बदलकर {0} हुआ
+A room you saved is filled|तुम्ही सेव्ह केलेली रूम भरली|आपका सेव किया रूम भर गया
+A room you asked about was removed|तुम्ही विचारलेली रूम काढली गेली|जिस रूम के बारे में आपने पूछा, वह हटा दिया गया
+You can chat with each other now.|आता तुम्ही एकमेकांशी चॅट करू शकता.|अब आप एक-दूसरे से चैट कर सकते हैं।
+Your room is approved|तुमची रूम मंजूर झाली|आपका रूम मंज़ूर हो गया
+Your room was not approved|तुमची रूम मंजूर झाली नाही|आपका रूम मंज़ूर नहीं हुआ
+Your room was taken down|तुमची रूम काढली गेली|आपका रूम हटा दिया गया
+Your room is verified|तुमची रूम पडताळली गेली|आपका रूम सत्यापित हुआ
+Your review is published|तुमचा रिव्ह्यू प्रसिद्ध झाला|आपका रिव्यू प्रकाशित हुआ
+New review about you|तुमच्याबद्दल नवीन रिव्ह्यू|आपके बारे में नया रिव्यू
+New review of your room|तुमच्या रूमचा नवीन रिव्ह्यू|आपके रूम का नया रिव्यू
+New answer to your post|तुमच्या पोस्टला नवीन उत्तर|आपकी पोस्ट पर नया जवाब
+We checked your report|आम्ही तुमची तक्रार तपासली|हमने आपकी शिकायत जांची
+We acted on your report|आम्ही तुमच्या तक्रारीवर कारवाई केली|हमने आपकी शिकायत पर कार्रवाई की
+Your room stops showing after its end date|अंतिम तारखेनंतर तुमची रूम दिसणार नाही|अंतिम तारीख के बाद आपका रूम नहीं दिखेगा
+You are offline. Rooms and chats open when the internet is back.|तुम्ही ऑफलाइन आहात. इंटरनेट आल्यावर रूम्स आणि चॅट उघडतील.|आप ऑफ़लाइन हैं। इंटरनेट आने पर रूम और चैट खुलेंगे।
+Install app|अॅप इन्स्टॉल करा|ऐप इंस्टॉल करें
+Who can see room details?|रूमची माहिती कोण पाहू शकते?|रूम की जानकारी कौन देख सकता है?
+Anyone can see the latest rooms. Full details, location and contact numbers are only for registered students.|नवीन रूम्स कोणीही पाहू शकते. पूर्ण माहिती, पत्ता आणि संपर्क नंबर फक्त नोंदणीकृत विद्यार्थ्यांना दिसतात.|नए रूम कोई भी देख सकता है। पूरी जानकारी, पता और संपर्क नंबर सिर्फ़ रजिस्टर्ड छात्रों के लिए हैं।
+Does it cost anything to post a room?|रूम पोस्ट करायला पैसे लागतात का?|क्या रूम पोस्ट करने के पैसे लगते हैं?
+No. Registered students can post rooms free of charge.|नाही. नोंदणीकृत विद्यार्थी मोफत रूम पोस्ट करू शकतात.|नहीं। रजिस्टर्ड छात्र मुफ़्त में रूम पोस्ट कर सकते हैं।
+Why must I verify my email before posting?|पोस्ट करण्यापूर्वी ईमेल का पडताळायचा?|पोस्ट करने से पहले ईमेल क्यों सत्यापित करें?
+It helps stop fake posts. We send a 6-digit code to your email.|त्यामुळे खोट्या पोस्ट रोखता येतात. आम्ही ईमेलवर ६ अंकी कोड पाठवतो.|इससे नकली पोस्ट रुकती हैं। हम ईमेल पर 6 अंकों का कोड भेजते हैं।
+Will everyone see my exact address?|माझा अचूक पत्ता सर्वांना दिसेल का?|क्या मेरा सही पता सबको दिखेगा?
+Only if you choose that while posting. Otherwise students see the area and an approximate map location.|पोस्ट करताना तुम्ही तसे निवडले तरच. नाहीतर फक्त भाग आणि नकाशावर अंदाजे जागा दिसते.|सिर्फ़ तब जब आप पोस्ट करते समय यह चुनें। नहीं तो इलाका और नक्शे पर अनुमानित जगह दिखती है।
+Are the rooms checked by RoomVacancy24?|RoomVacancy24 रूम्स तपासते का?|क्या RoomVacancy24 रूम जांचता है?
+Not unless a room shows a Verified badge. Always visit the room and meet the roommates before paying.|पडताळणी बॅज असेल तरच तपासलेली असते. पैसे देण्यापूर्वी नेहमी रूम पहा आणि रूममेट्सना भेटा.|सिर्फ़ सत्यापित बैज वाला रूम जांचा गया होता है। पैसे देने से पहले हमेशा रूम देखें और रूममेट से मिलें।
+contributors|योगदानकर्ते|योगदानकर्ता
+Room ID|रूम आयडी|रूम आईडी
+, posted|, पोस्ट:|, पोस्ट:
+Up to|जास्तीत जास्त|ज़्यादा से ज़्यादा
+photos and 1 video (MP4,|फोटो आणि 1 व्हिडिओ (MP4,|फोटो और 1 वीडियो (MP4,
+Detail|तपशील|विवरण
+Separate with commas: cricket, chess|स्वल्पविरामाने वेगळे करा: क्रिकेट, बुद्धिबळ|अल्पविराम से अलग करें: क्रिकेट, शतरंज
+Turn this off when you have found someone. Your answers are kept.|रूममेट मिळाल्यावर हे बंद करा. तुमची उत्तरे राहतात.|रूममेट मिलने पर इसे बंद करें। आपके जवाब रहेंगे।
+(unread)|(न वाचलेले)|(न पढ़ा)
+{0} marked everything between you as settled|{0} यांनी तुमच्यातला सर्व हिशोब मिटला म्हणून नोंदवला|{0} ने आपके बीच का पूरा हिसाब चुका दर्ज किया
+For example: name@college.ac.in|उदाहरण: name@college.ac.in|उदाहरण: name@college.ac.in
+and choose Verify on a room.|मध्ये जाऊन रूमवर पडताळा निवडा.|में जाकर रूम पर सत्यापित करें चुनें।
+For example: early riser, quiet, plays cricket|उदाहरण: लवकर उठतो/उठते, शांत, क्रिकेट खेळतो/खेळते|उदाहरण: जल्दी उठना, शांत, क्रिकेट खेलना
+If something is wrong|काही चुकीचे वाटल्यास|कुछ गलत लगे तो
+Use Report on a room, profile, message or review. Our team checks every report.|रूम, प्रोफाइल, मेसेज किंवा रिव्ह्यूवर तक्रार करा. आमची टीम प्रत्येक तक्रार तपासते.|रूम, प्रोफाइल, मैसेज या रिव्यू पर शिकायत करें। हमारी टीम हर शिकायत जांचती है।
+Block a student to stop all contact.|संपर्क थांबवण्यासाठी विद्यार्थ्याला ब्लॉक करा.|संपर्क रोकने के लिए छात्र को ब्लॉक करें।
+What the badges mean|बॅजचा अर्थ|बैज का मतलब
+Email verified: the student entered a code sent to that address.|ईमेल पडताळला: विद्यार्थ्याने त्या ईमेलवर आलेला कोड टाकला.|ईमेल सत्यापित: छात्र ने उस ईमेल पर आया कोड डाला।
+College email verified: the code went to a college address.|कॉलेज ईमेल पडताळला: कोड कॉलेजच्या ईमेलवर गेला होता.|कॉलेज ईमेल सत्यापित: कोड कॉलेज के ईमेल पर गया था।
+Student ID checked: our team compared an ID card with the profile.|विद्यार्थी ओळखपत्र तपासले: आमच्या टीमने ओळखपत्र प्रोफाइलशी तपासले.|छात्र पहचान पत्र जांचा गया: हमारी टीम ने पहचान पत्र प्रोफाइल से मिलाया।
+Verified room: our team checked a document that shows the address. We do not visit rooms, so still see it yourself.|पडताळलेली रूम: आमच्या टीमने पत्ता असलेले कागदपत्र तपासले. आम्ही रूमला भेट देत नाही, म्हणून स्वतः पाहून या.|सत्यापित रूम: हमारी टीम ने पते वाला दस्तावेज़ जांचा। हम रूम देखने नहीं जाते, इसलिए खुद देखें।
+About RoomVacancy24|RoomVacancy24 बद्दल|RoomVacancy24 के बारे में
+RoomVacancy24 helps students find a place to live. If your room has a free bed, post it. If you need a room, search by city, area or college and talk to the students who already live there.|RoomVacancy24 विद्यार्थ्यांना राहण्याची जागा शोधायला मदत करते. तुमच्या रूममध्ये बेड रिकामा असेल तर पोस्ट करा. रूम हवी असेल तर शहर, भाग किंवा कॉलेजने शोधा आणि तिथे राहणाऱ्या विद्यार्थ्यांशी बोला.|RoomVacancy24 छात्रों को रहने की जगह खोजने में मदद करता है। आपके रूम में बेड खाली है तो पोस्ट करें। रूम चाहिए तो शहर, इलाके या कॉलेज से खोजें और वहां रहने वाले छात्रों से बात करें।
+Who can use it|कोण वापरू शकते|कौन इस्तेमाल कर सकता है
+Any student aged 16 or over. Room details and contact numbers are visible only after you register.|१६ किंवा जास्त वयाचा कोणताही विद्यार्थी. रूमची माहिती आणि संपर्क नंबर नोंदणीनंतरच दिसतात.|16 या ज़्यादा उम्र का कोई भी छात्र। रूम की जानकारी और संपर्क नंबर रजिस्टर करने के बाद ही दिखते हैं।
+What we do not do|आम्ही काय करत नाही|हम क्या नहीं करते
+We are not agents, we do not own the rooms, and we do not take rent or deposits. A room is checked by us only if it shows a Verified badge.|आम्ही एजंट नाही, रूम्स आमच्या नाहीत, आणि आम्ही भाडे किंवा डिपॉझिट घेत नाही. पडताळणी बॅज असलेली रूमच आम्ही तपासलेली असते.|हम एजेंट नहीं हैं, रूम हमारे नहीं हैं, और हम किराया या डिपॉज़िट नहीं लेते। सिर्फ़ सत्यापित बैज वाला रूम ही हमने जांचा होता है।
+with questions or problems.|: प्रश्न किंवा अडचणींसाठी.|: सवाल या परेशानी के लिए।
+Report sent. We will look at it.|तक्रार पाठवली. आम्ही तपासू.|शिकायत भेजी गई। हम जांचेंगे।
+Marked as paid|दिले म्हणून नोंदवले|चुकाया दर्ज हुआ
+Marked as not paid|बाकी म्हणून नोंदवले|बाकी दर्ज हुआ
+This room is not open now.|ही रूम सध्या उपलब्ध नाही.|यह रूम अभी उपलब्ध नहीं है।
+This is your own room.|ही तुमचीच रूम आहे.|यह आपका ही रूम है।
+You already have an open request for this room.|या रूमसाठी तुमची विनंती आधीच सुरू आहे.|इस रूम के लिए आपका अनुरोध पहले से चालू है।
+This room was just changed. Reload and try again.|ही रूम आत्ताच बदलली. पान पुन्हा लोड करून प्रयत्न करा.|यह रूम अभी बदला गया। पेज फिर लोड करके कोशिश करें।
+This request was just changed. Reload and try again.|ही विनंती आत्ताच बदलली. पान पुन्हा लोड करून प्रयत्न करा.|यह अनुरोध अभी बदला गया। पेज फिर लोड करके कोशिश करें।
+This request no longer exists.|ही विनंती आता नाही.|यह अनुरोध अब नहीं है।
+This post no longer exists.|ही पोस्ट आता नाही.|यह पोस्ट अब नहीं है।
+This expense no longer exists.|हा खर्च आता नाही.|यह खर्च अब नहीं है।
+This profile is private or no longer exists.|ही प्रोफाइल खाजगी आहे किंवा आता नाही.|यह प्रोफाइल निजी है या अब नहीं है।
+This student no longer exists.|हा विद्यार्थी आता नाही.|यह छात्र अब नहीं है।
+This student is not looking for roommates now.|हा विद्यार्थी सध्या रूममेट शोधत नाही.|यह छात्र अभी रूममेट नहीं खोज रहा।
+Nothing is open between you.|तुमच्यात काही बाकी नाही.|आपके बीच कुछ बाकी नहीं।
+You can chat after they accept your request, or about a room they have posted.|त्यांनी विनंती मान्य केल्यावर किंवा त्यांच्या रूमबद्दल तुम्ही चॅट करू शकता.|उनके अनुरोध स्वीकार करने पर या उनके रूम के बारे में आप चैट कर सकते हैं।
+The email could not be sent. Try again later.|ईमेल पाठवता आला नाही. नंतर प्रयत्न करा.|ईमेल नहीं भेजा जा सका। बाद में कोशिश करें।
+Log in to continue.|पुढे जाण्यासाठी लॉग इन करा.|आगे बढ़ने के लिए लॉग इन करें।
+Each photo must be under 5 MB.|प्रत्येक फोटो 5 MB पेक्षा लहान हवा.|हर फोटो 5 MB से छोटा होना चाहिए।
+You already have a list with this name.|या नावाची यादी आधीच आहे.|इस नाम की सूची पहले से है।
+You have already reported this. We are looking at it.|तुम्ही याची तक्रार आधीच केली आहे. आम्ही तपासत आहोत.|आप इसकी शिकायत पहले ही कर चुके हैं। हम जांच रहे हैं।
+This reset link has expired or was already used. Ask for a new one.|या लिंकची मुदत संपली किंवा ती वापरली गेली. नवीन मागवा.|यह लिंक समाप्त हो गई या इस्तेमाल हो चुकी। नई मंगाएं।
+Choose a city from the list.|यादीतून शहर निवडा.|सूची से शहर चुनें।
+{0} marked {1} as paid|{0} यांनी {1} दिले म्हणून नोंदवले|{0} ने {1} चुकाया दर्ज किया
+{0} marked {1} as not paid|{0} यांनी {1} बाकी म्हणून नोंदवले|{0} ने {1} बाकी दर्ज किया
+{0} added {1}|{0} यांनी खर्च जोडला: {1}|{0} ने खर्च जोड़ा: {1}
+{0} changed {1}|{0} यांनी खर्च बदलला: {1}|{0} ने खर्च बदला: {1}
+{0} km away|{0} किमी दूर|{0} किमी दूर
+My area|माझा विभाग|मेरा हिस्सा

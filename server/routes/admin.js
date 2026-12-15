@@ -1,0 +1,60 @@
+import { Router } from 'express';
+import * as content from '../controllers/admin/content.controller.js';
+import * as mod from '../controllers/admin/moderation.controller.js';
+import * as overview from '../controllers/admin/overview.controller.js';
+import { changePassword } from '../controllers/student.controller.js';
+import { requireAuth, requireRole } from '../middleware/auth.js';
+import { passwordLimit } from '../middleware/rateLimit.js';
+import { body, search } from '../middleware/validate.js';
+import * as schemas from '../utils/schemas.js';
+
+// Moderators and admins: daily checking work.
+export const admin = Router().use(requireAuth, requireRole('moderator', 'admin'));
+admin.get('/dashboard', overview.dashboard);
+admin.get('/analytics', overview.dashboard);
+admin.get('/activity', search(schemas.adminActivity), overview.activity);
+admin.put('/profile', body(schemas.staffProfile), overview.updateName);
+admin.put('/password', passwordLimit, body(schemas.changePassword), changePassword);
+
+admin.get('/students', search(schemas.adminStudents), mod.students);
+admin.get('/students/:id', mod.student);
+admin.patch('/students/:id', body(schemas.studentAction), mod.changeStudent);
+admin.get('/listings', search(schemas.adminListings), mod.rooms);
+admin.get('/listings/:id', mod.room);
+admin.patch('/listings/:id/approve', mod.approveRoom);
+admin.patch('/listings/:id/reject', body(schemas.rejection), mod.rejectRoom);
+admin.patch('/listings/:id/verify', body(schemas.verified), mod.verifyRoom);
+admin.get('/reports', search(schemas.adminReports), mod.reports);
+admin.get('/reports/:id/photo', mod.reportImage);
+admin.delete('/reports/:id/post', mod.removeReportedPost);
+admin.patch('/reports/:id', body(schemas.reportDecision), mod.decideReport);
+admin.get('/verifications', search(schemas.adminDecisions), mod.verifications);
+admin.get('/verifications/:id/document', mod.document);
+admin.patch('/verifications/:id', body(schemas.decision), mod.decideVerification);
+admin.get('/reviews', search(schemas.adminDecisions), mod.reviews);
+admin.patch('/reviews/:id', body(schemas.decision), mod.decideReview);
+admin.get('/messages', search(schemas.adminContacts), mod.contacts);
+admin.patch('/messages/:id', body(schemas.contactStatus), mod.changeContact);
+
+// Admins only: anything that changes the site, the team, or cannot be undone.
+admin.use(requireRole('admin'));
+admin.delete('/students/:id', mod.removeStudent);
+admin.get('/lists/:kind', search(schemas.placeSearch), content.places);
+admin.post('/lists/:kind', body(schemas.place), content.addPlace);
+admin.put('/lists/:kind/:id', body(schemas.place), content.changePlace);
+admin.delete('/lists/:kind/:id', content.removePlace);
+admin.post('/lists/:kind/:id/merge', body(schemas.mergePlace), content.mergePlaces);
+admin.get('/faq', content.faq);
+admin.post('/faq', body(schemas.faq), content.addFaq);
+admin.put('/faq/:id', body(schemas.faq), content.changeFaq);
+admin.delete('/faq/:id', content.removeFaq);
+admin.get('/announcements', search(schemas.pageOnly), content.announcements);
+admin.post('/announcements', body(schemas.announcement), content.addAnnouncement);
+admin.post('/announcements/:id/publish', content.publishAnnouncement);
+admin.delete('/announcements/:id', content.removeAnnouncement);
+admin.get('/settings', overview.settings);
+admin.put('/settings', body(schemas.appSettings), overview.updateSettings);
+admin.get('/team', overview.team);
+admin.post('/team', body(schemas.teamMember), overview.addMember);
+admin.patch('/team/:id', body(schemas.teamChange), overview.changeMember);
+admin.get('/audit', search(schemas.pageOnly), overview.auditLog);
