@@ -1,9 +1,12 @@
 import { lazy, Suspense, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
+import { motion } from 'framer-motion';
 import { Alert, Avatar, Button, Chip, Skeleton } from '@mui/material';
-import { ArrowLeft, CalendarCheck, Check, Flag, MapPin, MessageCircle, MessagesSquare, Phone, QrCode, Share2, ShieldAlert } from 'lucide-react';
+import { ArrowLeft, CalendarCheck, Check, Flag, MapPin, MessagesSquare, Phone, QrCode, Share2, ShieldAlert } from 'lucide-react';
 import { Failed } from '../../components/Feedback';
 import { Cover, FavoriteButton } from '../../components/RoomCard';
+import BrandIcon from '../../components/BrandIcon';
+import Reveal from '../../components/Reveal';
 import Badges from '../../components/Badges';
 import ReportDialog from '../../components/ReportDialog';
 import Reviews, { RatingLine } from '../../components/Reviews';
@@ -75,21 +78,21 @@ export default function RoomDetails() {
             <div className="mt-5 flex items-start justify-between gap-4"><h1 translate="no" className="wrap-anywhere">{room.title}</h1>{!room.mine && <FavoriteButton room={room} />}</div>
             <p className="mt-2 flex items-center gap-1 text-muted"><MapPin size={18} className="shrink-0 text-primary" />{place(room.area, room.city, room.state) || 'Location not added'}</p>{room.rating.count > 0 && <p className="mt-2"><RatingLine rating={room.rating} /></p>}
             <div className="mt-3 flex flex-wrap gap-2"><Chip label={room.categoryName} color="primary" /><Chip label={PREFERRED[room.preferredGender]} /><Chip label={FURNISHING[room.furnishing]} />{room.verified && <Chip label="Verified" color="success" />}{room.status !== 'active' && <Chip label={STATUS[room.status].label} color={STATUS[room.status].color} />}</div></div>
-          <section className="panel order-3"><h2 className="mb-4 text-xl">Room details</h2><Facts items={[['Beds free', room.availableBeds], ['Living there now', room.currentRoommates || 'No one'], ['Available from', isFuture(room.availableFrom) ? shortDate(room.availableFrom) : 'Now'], ['Suits', TENANT[room.tenantType]], ['Food', FOOD[room.foodPreference]], ['Smoking', SMOKING[room.smoking]], ['Sleep', SLEEP[room.sleepSchedule]], room.college && ['Near college', room.college], room.collegeDistanceKm != null && ['Distance to college', `${room.collegeDistanceKm} km`]]} /></section>
-          {room.amenities.length > 0 && <section className="panel order-3"><h2 className="mb-4 text-xl">Facilities</h2><ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">{room.amenities.map((a) => <li key={a.slug} className="flex items-center gap-2 font-medium"><Check size={19} className="shrink-0 text-success" aria-hidden="true" />{a.name}</li>)}</ul></section>}
-          {room.description && <section className="panel order-3"><h2 className="mb-3 text-xl">About this room</h2><p translate="no" className="max-w-prose whitespace-pre-wrap wrap-anywhere">{room.description}</p></section>}
+          <Reveal className="panel order-3"><h2 className="mb-4 text-xl">Room details</h2><Facts items={[['Beds free', room.availableBeds], ['Living there now', room.currentRoommates || 'No one'], ['Available from', isFuture(room.availableFrom) ? shortDate(room.availableFrom) : 'Now'], ['Suits', TENANT[room.tenantType]], ['Food', FOOD[room.foodPreference]], ['Smoking', SMOKING[room.smoking]], ['Sleep', SLEEP[room.sleepSchedule]], room.college && ['Near college', room.college], room.collegeDistanceKm != null && ['Distance to college', `${room.collegeDistanceKm} km`]]} /></Reveal>
+          {room.amenities.length > 0 && <Reveal className="panel order-3"><h2 className="mb-4 text-xl">Facilities</h2><ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">{room.amenities.map((a) => <li key={a.slug} className="flex items-center gap-2 font-medium"><Check size={19} className="shrink-0 text-success" aria-hidden="true" />{a.name}</li>)}</ul></Reveal>}
+          {room.description && <Reveal className="panel order-3"><h2 className="mb-3 text-xl">About this room</h2><p translate="no" className="max-w-prose whitespace-pre-wrap wrap-anywhere">{room.description}</p></Reveal>}
           <section className="panel order-3"><h2 className="mb-3 text-xl">Location</h2><p className="mb-3">{location || 'Not added yet'}</p>
             {!room.exactLocation && <p className="mb-3 text-sm text-muted">{room.mine ? 'Other students see only the area and an approximate map position.' : 'The student has chosen to show only the approximate area. Ask for the address before visiting.'}</p>}
             {room.lat != null && <RoomMap key={room.id} point={[room.lat, room.lng]} approximate={!room.exactLocation && !room.mine} />}
-            {location && <Button variant="outlined" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapTarget)}`} target="_blank" rel="noopener" startIcon={<MapPin size={18} />} sx={{ mt: 2 }}>Open in Google Maps</Button>}</section>
+            {location && <Button variant="outlined" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapTarget)}`} target="_blank" rel="noopener" startIcon={<BrandIcon name="maps" />} sx={{ mt: 2 }}>Open in Google Maps</Button>}</section>
           {room.status !== 'draft' && <Reviews type="listing" id={room.id} className="order-3" />}
         </div>
-        <aside className="order-2 lg:sticky lg:top-24 lg:self-start"><div className="panel grid gap-4">
+        <motion.aside initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.5, delay: 0.1, ease: [0.2, 0.7, 0.2, 1] }} className="order-2 lg:sticky lg:top-24 lg:self-start"><div className="panel grid gap-4">
           <div><p className="text-3xl font-bold text-primary">{room.rent ? rupees(room.rent) : 'Not added'}</p><p className="text-sm text-muted">per person / month</p></div>
           <dl className="grid gap-1.5 border-y border-line py-3">{[['Deposit', room.deposit], ...charges].map(([label, value]) => <div key={label} className="flex justify-between"><dt className="text-muted">{label}</dt><dd className="font-semibold">{value ? rupees(value) : 'None'}</dd></div>)}</dl>
           <div className="flex items-center gap-3"><Avatar src={room.owner.photo ? media(room.owner.photo) : undefined} alt="" sx={{ bgcolor: 'primary.main', fontWeight: 700 }}>{room.owner.name[0].toUpperCase()}</Avatar><div className="min-w-0"><p translate="no" className="font-semibold wrap-anywhere">{room.owner.id ? <Link to={room.mine ? '/profile' : `/students/${room.owner.id}`} translate="no" className="hover:underline">{room.owner.name}</Link> : room.owner.name}</p><p className="text-sm text-muted">{room.mine ? 'Posted by you' : !room.owner.emailVerified && 'Email not verified'}</p>{!room.mine && <Badges student={room.owner} />}</div></div>
           {room.mine ? <Button component={Link} to={`/rooms/${room.id}/edit`} variant="contained">{room.status === 'draft' ? 'Finish and publish' : 'Edit room'}</Button>
-            : room.mobile ? <><Button variant="contained" href={`tel:+91${room.mobile}`} startIcon={<Phone size={19} />}>Call {room.mobile}</Button><Button variant="outlined" href={`https://wa.me/91${room.mobile}?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener" startIcon={<MessageCircle size={19} />}>WhatsApp</Button></>
+            : room.mobile ? <><Button variant="contained" href={`tel:+91${room.mobile}`} startIcon={<Phone size={19} />}>Call {room.mobile}</Button><Button variant="outlined" href={`https://wa.me/91${room.mobile}?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener" startIcon={<BrandIcon name="whatsapp" />} sx={{ borderColor: '#25D366', color: (t) => (t.palette.mode === 'dark' ? '#4ADE80' : '#128C4A'), '&:hover': { borderColor: '#25D366', bgcolor: 'rgb(37 211 102 / .08)' } }}>WhatsApp</Button></>
             : <p className="rounded-xl bg-sky p-3 text-sm">{room.status === 'active' ? 'This student has not shared a phone number. Use chat instead.' : 'This room is not open now, so the phone number is hidden.'}</p>}
           {!room.mine && room.status === 'active' && <>
             <ChatButton target={{ listingId: room.id }} variant="outlined" icon={MessagesSquare}>Chat on RoomVacancy24</ChatButton>
@@ -101,16 +104,16 @@ export default function RoomDetails() {
           {!room.mine && <p className="flex gap-2 text-sm text-muted"><ShieldAlert size={18} className="shrink-0 text-warning" /><span>Visit the room before paying. <Link to="/safety" className="link">Safety tips</Link></span></p>}
           {!room.mine && <Button size="small" color="error" onClick={() => setReporting(true)} startIcon={<Flag size={18} />}>Report room</Button>}
           <p className="text-sm text-muted">Room ID {room.id}{room.publishedAt && <>, posted {shortDate(room.publishedAt)}</>}</p>
-        </div></aside>
+        </div></motion.aside>
       </div>
       {qr && <Suspense fallback={null}><QrDialog room={room} url={`${window.location.origin}/rooms/${room.id}`} onClose={() => setQr(false)} /></Suspense>}
       {reporting && <ReportDialog target={{ type: 'listing', id: room.id }} onClose={() => setReporting(false)} />}
       {asking && <RequestDialog room={room} onClose={() => setAsking(false)} onSent={() => { setAsking(false); reload(); }} />}
     </div>
-    <div className="sticky bottom-0 z-30 mt-6 flex items-center gap-3 border-t border-line bg-card/95 px-4 pt-2.5 pb-[max(.625rem,env(safe-area-inset-bottom))] backdrop-blur lg:hidden">
+    <motion.div initial={{ y: 80 }} animate={{ y: 0 }} transition={{ type: 'spring', stiffness: 300, damping: 30, delay: 0.2 }} className="sticky bottom-0 z-30 mt-6 flex items-center gap-3 border-t border-line bg-card/95 px-4 pt-2.5 pb-[max(.625rem,env(safe-area-inset-bottom))] backdrop-blur lg:hidden">
       <p className="mr-auto leading-tight"><strong className="block text-xl text-primary">{room.rent ? rupees(room.rent) : 'Not added'}</strong><span className="text-xs text-muted">per person / month</span></p>
       {room.mine ? <Button component={Link} to={`/rooms/${room.id}/edit`} variant="contained">{room.status === 'draft' ? 'Finish and publish' : 'Edit room'}</Button>
         : room.status === 'active' && <><ChatButton target={{ listingId: room.id }} variant={room.mobile ? 'outlined' : 'contained'} />{room.mobile && <Button variant="contained" href={`tel:+91${room.mobile}`} startIcon={<Phone size={18} />}>Call</Button>}</>}
-    </div></>
+    </motion.div></>
   );
 }

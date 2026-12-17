@@ -18,7 +18,16 @@ export const makeTheme = (dark) => createTheme({
   shape: { borderRadius: 12 },
   typography: { fontFamily: "'Figtree Variable', 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif", button: { textTransform: 'none', fontWeight: 700, fontSize: '1rem' } },
   components: {
-    MuiButton: { defaultProps: { disableElevation: true }, styleOverrides: { root: { minHeight: 44, paddingInline: 20 }, sizeSmall: { minHeight: 38, paddingInline: 14, fontSize: '.95rem' } } },
+    MuiButton: {
+      defaultProps: { disableElevation: true },
+      styleOverrides: {
+        root: { minHeight: 44, paddingInline: 20, transition: 'transform .2s cubic-bezier(.2,.7,.2,1), box-shadow .2s, background-color .2s', '&:active': { transform: 'scale(.97)' } },
+        contained: { '&:hover': { transform: 'translateY(-2px)', boxShadow: '0 10px 22px -8px rgb(7 91 200 / .55)' }, '&.Mui-disabled': { transform: 'none' } },
+        containedPrimary: dark ? {} : { backgroundImage: 'linear-gradient(135deg, #0a6ae6, #075bc8 55%, #0a4fb0)' },
+        sizeSmall: { minHeight: 38, paddingInline: 14, fontSize: '.95rem' },
+      },
+    },
+    MuiIconButton: { styleOverrides: { root: { transition: 'transform .2s, background-color .2s', '&:hover': { transform: 'scale(1.08)' } } } },
     MuiTextField: { defaultProps: { fullWidth: true } },
     MuiDialog: { defaultProps: { fullWidth: true, maxWidth: 'xs' }, styleOverrides: { paper: { borderRadius: 20, backgroundImage: 'none', '@media (max-width: 600px)': { margin: 16, width: 'calc(100% - 32px)', maxHeight: 'calc(100% - 32px)' } } } },
     MuiPaper: { styleOverrides: { root: { backgroundImage: 'none' } } },

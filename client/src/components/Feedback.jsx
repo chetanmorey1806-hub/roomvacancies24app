@@ -4,8 +4,8 @@ import { CloudOff, SearchX } from 'lucide-react';
 
 export function Empty({ icon: Icon = SearchX, title, children, action }) {
   return (
-    <div className="panel py-12 text-center">
-      <span className="mx-auto mb-4 grid size-20 place-items-center rounded-full bg-sky text-primary"><Icon className="size-9" aria-hidden="true" /></span>
+    <div className="panel py-12 text-center [animation:rise_.5s_ease_both]">
+      <span className="pop relative mx-auto mb-4 grid size-20 place-items-center rounded-full bg-sky text-primary"><span aria-hidden="true" className="absolute inset-0 animate-ping rounded-full bg-primary/10 [animation-duration:2.5s]" /><Icon className="floaty size-9" aria-hidden="true" /></span>
       <h2 className="text-xl">{title}</h2>
       <p className="mx-auto mt-1 mb-5 max-w-md text-muted">{children}</p>
       {action}
