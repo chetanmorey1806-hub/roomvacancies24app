@@ -4,6 +4,7 @@ import * as listings from '../models/listings.js';
 import * as users from '../models/users.js';
 import { emailConfigured } from '../services/mail.js';
 import { checkOtp, resendOtp } from '../services/otp.js';
+import { phoneConfigured, verifiedPhone } from '../services/firebase.js';
 import { AppError } from '../utils/errors.js';
 import { ok } from '../utils/respond.js';
 
@@ -46,7 +47,7 @@ export async function report(req, res) {
 export async function status(req, res) {
   const rows = await query(`SELECT v.id, v.kind, v.status, v.admin_note AS note, v.created_at AS createdAt, l.public_id AS listingId, l.title FROM verification_requests v
     LEFT JOIN room_listings l ON l.id = v.listing_id WHERE v.user_id = ? AND (v.listing_id IS NULL OR l.deleted_at IS NULL) ORDER BY v.id DESC LIMIT 50`, [req.user.id]);
-  ok(res, { items: rows });
+  ok(res, { items: rows, mobileReady: phoneConfigured() });
 }
 
 // Addresses like gmail.com prove nothing about a college. Without a domain set by an admin, only academic endings are accepted.
@@ -61,6 +62,15 @@ export async function sendCollegeCode(req, res) {
   await resendOtp(req.user.id, 'college_email', email);
   ok(res, { emailConfigured });
 }
+// The browser proves the SMS code with Firebase; the number in Firebase's token must be the one on the account.
+export async function verifyMobile(req, res) {
+  const phone = await verifiedPhone(req.input.idToken);
+  if (!req.user.mobile) throw new AppError(400, 'Add your mobile number in My profile first.');
+  if (phone !== req.user.mobile) throw new AppError(400, 'The code was sent to a different number from the one on your account.');
+  await query('UPDATE users SET mobile_verified_at = NOW() WHERE id = ? AND mobile = ?', [req.user.id, phone]);
+  ok(res, { user: await users.ownProfile(req.user.id) });
+}
+
 export async function verifyCollegeEmail(req, res) {
   const email = await checkOtp(req.user.id, 'college_email', req.input.code);
   try {

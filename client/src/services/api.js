@@ -103,6 +103,7 @@ export const api = {
   verification: () => http.get('/verification'),
   sendCollegeCode: (email) => http.post('/verification/college-email', { email }),
   verifyCollegeEmail: (code) => http.post('/verification/college-email/confirm', { code }),
+  verifyMobile: (idToken) => http.post('/verification/mobile', { idToken }),
   requestCheck: (kind, blob, listingId) => { const form = new FormData(); form.append('kind', kind); if (listingId) form.append('listingId', listingId); form.append('document', blob, 'photo.jpg'); return http.post('/verification', form); },
   reviews: (type, id) => http.get('/reviews', { params: { type, id } }),
   sendReview: (data) => http.post('/reviews', data),

@@ -112,6 +112,7 @@ const k = Router().use(studentOnly);
 k.get('/', safety.status);
 k.post('/college-email', limit.otpLimit, body(schemas.collegeEmail), safety.sendCollegeCode);
 k.post('/college-email/confirm', body(schemas.otp), safety.verifyCollegeEmail);
+k.post('/mobile', limit.otpLimit, body(schemas.phoneToken), safety.verifyMobile);
 k.post('/', requireVerifiedEmail, limit.requestLimit, identityDocument, body(schemas.checkRequest), safety.requestCheck);
 api.use('/verification', k);
 const w = Router().use(studentOnly);

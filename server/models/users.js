@@ -19,13 +19,13 @@ export async function profileColumns(conn, input) {
   return { ...row, college_id: await collegeId(conn, input.college), city_id: await cityId(conn, input.city) };
 }
 
-const PROFILE = `SELECT p.*, u.email, u.mobile, u.role, u.status, u.email_verified_at, u.created_at AS joined_at, c.name AS college, ci.name AS city
+const PROFILE = `SELECT p.*, u.email, u.mobile, u.role, u.status, u.email_verified_at, u.mobile_verified_at, u.created_at AS joined_at, c.name AS college, ci.name AS city
   FROM users u JOIN student_profiles p ON p.user_id = u.id LEFT JOIN colleges c ON c.id = p.college_id LEFT JOIN cities ci ON ci.id = p.city_id WHERE u.id = ?`;
 
 export async function ownProfile(userId) {
   const row = await one(PROFILE, [userId]);
   const profile = {
-    id: row.user_id, email: row.email, mobile: row.mobile, role: row.role, emailVerified: Boolean(row.email_verified_at), photo: row.photo,
+    id: row.user_id, email: row.email, mobile: row.mobile, mobileVerified: Boolean(row.mobile && row.mobile_verified_at), role: row.role, emailVerified: Boolean(row.email_verified_at), photo: row.photo,
     collegeEmail: row.college_email, collegeEmailVerified: Boolean(row.college_email_verified_at), idVerified: Boolean(row.id_verified_at),
     college: row.college, city: row.city, joinedAt: row.joined_at,
     ...Object.fromEntries(Object.entries(COLUMNS).map(([k, column]) => [k, row[column]])),

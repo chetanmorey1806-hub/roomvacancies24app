@@ -40,6 +40,7 @@ export const register = z.object({
   acceptTerms: z.literal(true, 'Accept the terms to register.'),
 });
 export const login = z.object({ identifier: required(120, 'your email or mobile number'), password: z.string({ error: 'Enter your password.' }).min(1, 'Enter your password.').max(200) });
+export const phoneToken = z.object({ idToken: z.string({ error: 'The phone check is missing.' }).min(20).max(5000) });
 export const otp = z.object({ code: z.string({ error: 'Enter the code.' }).trim().regex(/^\d{6}$/, 'Enter the 6-digit code.') });
 export const forgotPassword = z.object({ email });
 export const resetPassword = z.object({ token: z.string().regex(/^[a-f0-9]{64}$/, 'This reset link is not valid.'), password });
